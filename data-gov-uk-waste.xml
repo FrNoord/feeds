@@ -4,7 +4,42 @@
     <title>data.gov.uk - waste</title>
     <link>https://ckan.publishing.service.gov.uk/api/action/package_search?q=waste&amp;rows=30&amp;sort=metadata_modified+desc</link>
     <description>Feed gemaakt door feedtest voor data.gov.uk - waste</description>
-    <lastBuildDate>Fri, 27 Nov 2026 07:21:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:48:58 GMT</lastBuildDate>
+    <item>
+      <title>Pollution Inventory</title>
+      <link>https://www.data.gov.uk/dataset/cfd94301-a2f2-48a2-9915-e477ca6d8b7e/pollution-inventory</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/cfd94301-a2f2-48a2-9915-e477ca6d8b7e/pollution-inventory</guid>
+      <pubDate>Mon, 30 Nov 2026 11:48:23 GMT</pubDate>
+      <description>There are ten downloadable files for this data; for the years 2013 to 2025 from the resource links. The Pollution Inventory (PI) has been developed to collate information on annual mass releases of specified substances to air controlled waters and sewers as well as quantities of waste transferred off site from large industrial sites regulated by the Agency. This replaced the Chemical Release Inventory (CRI) in 1998 and is sometimes referred to as the Inventory of Sources and Releases (ISR). T...</description>
+    </item>
+    <item>
+      <title>National Compliance Assessment</title>
+      <link>https://www.data.gov.uk/dataset/d49096ed-e89c-488f-9bae-d79ef4891394/national-compliance-assessment</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/d49096ed-e89c-488f-9bae-d79ef4891394/national-compliance-assessment</guid>
+      <pubDate>Mon, 30 Nov 2026 11:47:53 GMT</pubDate>
+      <description>This record contains datasets for 2014 to 2025 from the resource links. It contains information from the National Compliance Assessment Database - NCAD. It is a high level summary of types of compliance assessment activities carried out at permitted sites for waste operations and installations. INFORMATION WARNING We exclude sites where we accept Commercial Confidentiality or where National Security applies Attribution statement: © Environment Agency copyright and/or database right 2026. All ...</description>
+    </item>
+    <item>
+      <title>Materials Facilities Waste and Sampling Data January to December 2025</title>
+      <link>https://www.data.gov.uk/dataset/f4242037-4775-4856-89d7-bedc32e76443/materials-facilities-waste-and-sampling-data-january-to-december-2025</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/f4242037-4775-4856-89d7-bedc32e76443/materials-facilities-waste-and-sampling-data-january-to-december-2025</guid>
+      <pubDate>Mon, 30 Nov 2026 11:45:24 GMT</pubDate>
+      <description>The Environment Agency collects information submitted in quarterly combined waste returns by operators of notified Materials Facilities in England under Schedule 9 of the Environmental Permitting (England and Wales) Regulations 2016. The regulation require qualifying Materials Facilities to provide details of waste materials received from each supplier and specified output material where relevant. Materials Facilities are also required to sample input waste materials and may also be required ...</description>
+    </item>
+    <item>
+      <title>Compliance Ratings (Waste and Installations)</title>
+      <link>https://www.data.gov.uk/dataset/1b268e32-d399-4e1c-87a0-00a17a11fce6/compliance-ratings-waste-and-installations</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/1b268e32-d399-4e1c-87a0-00a17a11fce6/compliance-ratings-waste-and-installations</guid>
+      <pubDate>Mon, 30 Nov 2026 11:42:58 GMT</pubDate>
+      <description>This record holds data from 2015 to 2025. Previous years data is available on request. We use compliance ratings to help assess the risks from a regulated facility. An operator’s compliance record will affect whether they pay a subsistence charge that is higher or lower than the base charge. We will calculate a compliance rating for an operator based on their compliance record. We calculate a compliance rating after a permit has been issued and use a standard approach called the Compliance Cl...</description>
+    </item>
+    <item>
+      <title>Compliance Classification Scheme</title>
+      <link>https://www.data.gov.uk/dataset/a0def84f-110f-4f7a-9423-4532fb5d29fd/compliance-classification-scheme</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/a0def84f-110f-4f7a-9423-4532fb5d29fd/compliance-classification-scheme</guid>
+      <pubDate>Mon, 30 Nov 2026 11:42:57 GMT</pubDate>
+      <description>Datasets available are from 2014 to 2025 from the resources links. These datasets contain details of condition breaches on Environmental Permitting Regulations (2010) waste and installation permits from 2014. This dataset may exclude some records on the basis of National Security or Commercial Confidentiality. Supporting information is included within the file. Attribution statement: © Environment Agency copyright and/or database right 2026. All rights reserved.</description>
+    </item>
     <item>
       <title>Environmental Permits for disposal of waste sheep dip to land</title>
       <link>https://www.data.gov.uk/dataset/abf42ee6-a2eb-4fd7-8ff6-64d65163b8ce/environmental-permits-for-disposal-of-waste-sheep-dip-to-land</link>
