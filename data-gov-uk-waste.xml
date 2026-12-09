@@ -4,7 +4,14 @@
     <title>data.gov.uk - waste</title>
     <link>https://ckan.publishing.service.gov.uk/api/action/package_search?q=waste&amp;rows=30&amp;sort=metadata_modified+desc</link>
     <description>Feed gemaakt door feedtest voor data.gov.uk - waste</description>
-    <lastBuildDate>Tue, 01 Dec 2026 06:48:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:49:31 GMT</lastBuildDate>
+    <item>
+      <title>2025 Waste Data Interrogator</title>
+      <link>https://www.data.gov.uk/dataset/b90c23d6-3bf7-4e6d-9d7b-304dc2640c27/2025-waste-data-interrogator</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/b90c23d6-3bf7-4e6d-9d7b-304dc2640c27/2025-waste-data-interrogator</guid>
+      <pubDate>Tue, 08 Dec 2026 17:09:25 GMT</pubDate>
+      <description>Three resources are available on this record for 2025: - an excel data extract of wastes received at permitted sites - an excel data extract of waste removed from permitted sites - summary tables for England and the former planning regions (in open document spreadsheet format) We no longer publish the Waste Data Interrogator in MS Access. All operators of regulated waste management facilities have to provide us with details of the quantities and types of waste they deal with i.e. waste receiv...</description>
+    </item>
     <item>
       <title>Pollution Inventory</title>
       <link>https://www.data.gov.uk/dataset/cfd94301-a2f2-48a2-9915-e477ca6d8b7e/pollution-inventory</link>
@@ -346,13 +353,6 @@
       <guid isPermaLink="true">https://www.data.gov.uk/dataset/d75cc0a9-9448-4178-9c75-3f7f99a01d5b/multi-proxy-sediment-core-record-from-lagoon-3-rutland-water-nature-reserve-uk-1976-2023-nutrie</guid>
       <pubDate>Fri, 13 Nov 2026 17:35:09 GMT</pubDate>
       <description>This dataset comprises an annually interpolated, multi-proxy geochemical and biological record from a sediment core sequence collected from Lagoon 3 (LG3), Rutland Water Nature Reserve, Rutland, UK, spanning 1976 to 2023 CE. LG3 is a shallow (3-4 m) constructed lagoon that has received water exclusively from the final treated effluent of Oakham Water Recycling Centre since 1979, with no other surface inflows or storm overflow inputs. The site therefore constitutes a controlled natural experim...</description>
-    </item>
-    <item>
-      <title>Permeability, XRD, and mercury intrusion data, and SEM backscatter images from samples of the Cropwell Bridge (Cropwell Bishop) borehole</title>
-      <link>https://www.data.gov.uk/dataset/4e32cd93-f832-4f02-9d88-a65b0517ce20/permeability-xrd-and-mercury-intrusion-data-and-sem-backscatter-images-from-samples-of-the-crop</link>
-      <guid isPermaLink="true">https://www.data.gov.uk/dataset/4e32cd93-f832-4f02-9d88-a65b0517ce20/permeability-xrd-and-mercury-intrusion-data-and-sem-backscatter-images-from-samples-of-the-crop</guid>
-      <pubDate>Fri, 13 Nov 2026 17:34:05 GMT</pubDate>
-      <description>This data repository contains all raw data files for permeability measurement, X-ray diffraction (XRD) analysis, high resolution SEM backscatter images and mercury intrusion data files for core material obtained from the Cropwell Bridge (Cropwell Bishop) borehole [SK63NE/28]. This core material is stored at the British Geological Survey, Nottinghamshire. This study presents a comprehensive experimental characterisation of gas permeability, mineralogy and microstructure through a continuous ~ ...</description>
     </item>
   </channel>
 </rss>
