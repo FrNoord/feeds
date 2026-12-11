@@ -4,7 +4,14 @@
     <title>data.gov.uk - waste</title>
     <link>https://ckan.publishing.service.gov.uk/api/action/package_search?q=waste&amp;rows=30&amp;sort=metadata_modified+desc</link>
     <description>Feed gemaakt door feedtest voor data.gov.uk - waste</description>
-    <lastBuildDate>Wed, 09 Dec 2026 06:49:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:05:31 GMT</lastBuildDate>
+    <item>
+      <title>Waste Investigations Report</title>
+      <link>https://www.data.gov.uk/dataset/b0c92e12-ab70-4db3-b731-3db790f7dbd8/waste-investigations-report</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/b0c92e12-ab70-4db3-b731-3db790f7dbd8/waste-investigations-report</guid>
+      <pubDate>Thu, 10 Dec 2026 09:17:37 GMT</pubDate>
+      <description>This data shows details of waste investigations that the Environment Agency have dealt with along with the date and area in which they took place. The data gives details of the waste type and incident size and also the number of offenders involved in the incident and enforcement outcomes where applicable. Attribution statement: © Environment Agency copyright and/or database right 2016. All rights reserved.</description>
+    </item>
     <item>
       <title>2025 Waste Data Interrogator</title>
       <link>https://www.data.gov.uk/dataset/b90c23d6-3bf7-4e6d-9d7b-304dc2640c27/2025-waste-data-interrogator</link>
@@ -346,13 +353,6 @@
       <guid isPermaLink="true">https://www.data.gov.uk/dataset/e1f96fab-331e-4eb2-8a85-c305aa7bd5d7/product-characterisation-for-the-reductive-rejuvenation-of-waste-amine-solvents-from-carbon-cap</guid>
       <pubDate>Fri, 13 Nov 2026 17:36:20 GMT</pubDate>
       <description>UKCCSRC Call 2 Project C2-189. The data, which was produced as a result of a UK CCSRC Call 2 funded project, consists of the GC-MS characterisation results for the products collected from the rejuvenation tests of degraded amine sorbents from carbon capture and related model degradation compounds. The examined amine-based sorbent samples included one heavily degraded industrial MEA solvent, one degraded solid-supported polyethyleneimine sample and 6 model MEA degradation compounds (N-(2-Hydro...</description>
-    </item>
-    <item>
-      <title>Multi-proxy sediment core record from Lagoon 3, Rutland Water Nature Reserve, UK, 1976-2023: nutrient fractions, stable isotopes, photosynthetic pigments and microcystins</title>
-      <link>https://www.data.gov.uk/dataset/d75cc0a9-9448-4178-9c75-3f7f99a01d5b/multi-proxy-sediment-core-record-from-lagoon-3-rutland-water-nature-reserve-uk-1976-2023-nutrie</link>
-      <guid isPermaLink="true">https://www.data.gov.uk/dataset/d75cc0a9-9448-4178-9c75-3f7f99a01d5b/multi-proxy-sediment-core-record-from-lagoon-3-rutland-water-nature-reserve-uk-1976-2023-nutrie</guid>
-      <pubDate>Fri, 13 Nov 2026 17:35:09 GMT</pubDate>
-      <description>This dataset comprises an annually interpolated, multi-proxy geochemical and biological record from a sediment core sequence collected from Lagoon 3 (LG3), Rutland Water Nature Reserve, Rutland, UK, spanning 1976 to 2023 CE. LG3 is a shallow (3-4 m) constructed lagoon that has received water exclusively from the final treated effluent of Oakham Water Recycling Centre since 1979, with no other surface inflows or storm overflow inputs. The site therefore constitutes a controlled natural experim...</description>
     </item>
   </channel>
 </rss>
