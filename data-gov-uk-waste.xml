@@ -4,7 +4,21 @@
     <title>data.gov.uk - waste</title>
     <link>https://ckan.publishing.service.gov.uk/api/action/package_search?q=waste&amp;rows=30&amp;sort=metadata_modified+desc</link>
     <description>Feed gemaakt door feedtest voor data.gov.uk - waste</description>
-    <lastBuildDate>Fri, 11 Dec 2026 07:05:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:37:19 GMT</lastBuildDate>
+    <item>
+      <title>Emissions Inventory</title>
+      <link>https://www.data.gov.uk/dataset/ef903248-1a2c-43be-b3c5-fc8e24cb213b/emissions-inventory1</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/ef903248-1a2c-43be-b3c5-fc8e24cb213b/emissions-inventory1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:24 GMT</pubDate>
+      <description>The Emissions Inventory (EI) dataset collects data from regulated industrial activities and includes annual emissions to air and controlled waters, off-site transfers of waste and transfers of pollutants to wastewater. The NRW EI includes all of the data from Wales that is published on the UK Pollutant Release and Transfer Register (UK PRTR) but also includes further emissions that are under the UK PRTR threshold. The published dataset has been redacted to not include confidential permits.</description>
+    </item>
+    <item>
+      <title>Subnational residual fuel consumption</title>
+      <link>https://www.data.gov.uk/dataset/cf609fce-0158-4b3d-901a-b81951f4eeeb/consumption_of_non-gas_non-electricity_and_non-road_transport_fuels</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/cf609fce-0158-4b3d-901a-b81951f4eeeb/consumption_of_non-gas_non-electricity_and_non-road_transport_fuels</guid>
+      <pubDate>Thu, 17 Dec 2026 12:08:15 GMT</pubDate>
+      <description>Statistics on the consumption of residual fuel data broken down by local authority. Residual fuels are fuels not used for electricity generation or road transport, and are defined as non-gas, non-electricity and non-road transport fuels. They include: coal, petroleum, manufactured solid fuels, bioenergy and waste. Accredited Official Statistics</description>
+    </item>
     <item>
       <title>Waste Investigations Report</title>
       <link>https://www.data.gov.uk/dataset/b0c92e12-ab70-4db3-b731-3db790f7dbd8/waste-investigations-report</link>
@@ -339,20 +353,6 @@
       <guid isPermaLink="true">https://www.data.gov.uk/dataset/2c2cfed2-b020-4a82-8240-55bae0f9fe1e/measurements-of-uranium-diffusion-and-reaction-in-soil-nerc-grant-ne-l000288-1</guid>
       <pubDate>Fri, 13 Nov 2026 17:41:59 GMT</pubDate>
       <description>Experimental results used to parameterise and a test a mathematical model of uranium diffusion and reaction in soil. The exeperiments and model are described in Darmovzalova J., Boghi A., Otten W., Eades, L., Roose T. &amp; Kirk G.J.D. (2019) Uranium diffusion and time-dependent adsorption-desorption in soil: a model and experimental testing of the model. Eur. J. Soil Sci., doi: 10.1111/ejss.12814. The research was funded by NERC, Radioactive Waste Management Ltd and the Environment Agency throug...</description>
-    </item>
-    <item>
-      <title>Seismic data and velocity models supporting Bentham et al., 2018, 'Investigating the use of 3-D full-waveform inversion to characterize the host rock at a geological disposal site (NERC grant NE/L000423/1)</title>
-      <link>https://www.data.gov.uk/dataset/f9acefb4-0823-41e9-9221-b769a48ec811/seismic-data-and-velocity-models-supporting-bentham-et-al-2018-investigating-the-use-of-3-d-ful</link>
-      <guid isPermaLink="true">https://www.data.gov.uk/dataset/f9acefb4-0823-41e9-9221-b769a48ec811/seismic-data-and-velocity-models-supporting-bentham-et-al-2018-investigating-the-use-of-3-d-ful</guid>
-      <pubDate>Fri, 13 Nov 2026 17:39:48 GMT</pubDate>
-      <description>Data deposited are connected to paper "Investigating the use of 3-D full-waveform inversion to characterize the host rock at a geological disposal site" by H.L.M. Bentham, J.V. Morgan and D.A. Angus, in Geophysical Journal International, https://doi.org/10.1093/gji/ggy386. The geological model consists of fractured granite host rock (depth: 800 - 1200 m) with an Excavated disturbed Zone (EdZ) that could be formed through constructing the tunnels. In addition to the host rock, the model contai...</description>
-    </item>
-    <item>
-      <title>Product characterisation for the reductive rejuvenation of waste amine solvents from carbon capture</title>
-      <link>https://www.data.gov.uk/dataset/e1f96fab-331e-4eb2-8a85-c305aa7bd5d7/product-characterisation-for-the-reductive-rejuvenation-of-waste-amine-solvents-from-carbon-cap</link>
-      <guid isPermaLink="true">https://www.data.gov.uk/dataset/e1f96fab-331e-4eb2-8a85-c305aa7bd5d7/product-characterisation-for-the-reductive-rejuvenation-of-waste-amine-solvents-from-carbon-cap</guid>
-      <pubDate>Fri, 13 Nov 2026 17:36:20 GMT</pubDate>
-      <description>UKCCSRC Call 2 Project C2-189. The data, which was produced as a result of a UK CCSRC Call 2 funded project, consists of the GC-MS characterisation results for the products collected from the rejuvenation tests of degraded amine sorbents from carbon capture and related model degradation compounds. The examined amine-based sorbent samples included one heavily degraded industrial MEA solvent, one degraded solid-supported polyethyleneimine sample and 6 model MEA degradation compounds (N-(2-Hydro...</description>
     </item>
   </channel>
 </rss>
