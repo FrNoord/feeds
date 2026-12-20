@@ -4,7 +4,14 @@
     <title>data.gov.uk - waste</title>
     <link>https://ckan.publishing.service.gov.uk/api/action/package_search?q=waste&amp;rows=30&amp;sort=metadata_modified+desc</link>
     <description>Feed gemaakt door feedtest voor data.gov.uk - waste</description>
-    <lastBuildDate>Fri, 18 Dec 2026 06:37:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:44:06 GMT</lastBuildDate>
+    <item>
+      <title>Concentrations of per- and polyfluoroalkyl substances (PFASs) in sediments of the Forth estuary, 2020-2021, and north Aberdeenshire coastline, 2023, Scotland</title>
+      <link>https://www.data.gov.uk/dataset/e567e0e6-0df2-45d0-a389-6dbee4c30f6c/concentrations-of-per-and-polyfluoroalkyl-substances-pfass-in-sediments-of-the-forth-estuary-20</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/e567e0e6-0df2-45d0-a389-6dbee4c30f6c/concentrations-of-per-and-polyfluoroalkyl-substances-pfass-in-sediments-of-the-forth-estuary-20</guid>
+      <pubDate>Fri, 18 Dec 2026 22:10:35 GMT</pubDate>
+      <description>This dataset comprises the concentrations of per- and polyfluoroalkyl substances (PFASs) measured in bed sediments collected from the Forth estuary in Scotland in 2020-2021, in addition to the north Aberdeenshire coastline in 2023. Bed sediment samples (n=151) were collected from November 2020 to July 2021 from the Forth estuary in Scotland, UK. Two sampling areas in the estuary were selected, covering the inner estuary (towards the head of the estuary), and the outer estuary (sites closer to...</description>
+    </item>
     <item>
       <title>Emissions Inventory</title>
       <link>https://www.data.gov.uk/dataset/ef903248-1a2c-43be-b3c5-fc8e24cb213b/emissions-inventory1</link>
@@ -346,13 +353,6 @@
       <guid isPermaLink="true">https://www.data.gov.uk/dataset/87735558-67b3-4730-b241-d25fc8749501/geophysical-logs-database1</guid>
       <pubDate>Fri, 13 Nov 2026 17:44:23 GMT</pubDate>
       <description>The British Geological Survey Geophysical Logs Database provides an index into downhole geophysical log data from onshore UK boreholes held by BGS within the National Geoscience Data Centre (NGDC). Geophysical log data may be used to understand stratigraphy, aid mapping work, assess resources like groundwater and quantify subsurface variability, so they are critical to many projects across the geoscience sector in the UK, including those which contribute towards net zero objectives such as th...</description>
-    </item>
-    <item>
-      <title>Measurements of uranium diffusion and reaction in soil (NERC grant NE/L000288/1)</title>
-      <link>https://www.data.gov.uk/dataset/2c2cfed2-b020-4a82-8240-55bae0f9fe1e/measurements-of-uranium-diffusion-and-reaction-in-soil-nerc-grant-ne-l000288-1</link>
-      <guid isPermaLink="true">https://www.data.gov.uk/dataset/2c2cfed2-b020-4a82-8240-55bae0f9fe1e/measurements-of-uranium-diffusion-and-reaction-in-soil-nerc-grant-ne-l000288-1</guid>
-      <pubDate>Fri, 13 Nov 2026 17:41:59 GMT</pubDate>
-      <description>Experimental results used to parameterise and a test a mathematical model of uranium diffusion and reaction in soil. The exeperiments and model are described in Darmovzalova J., Boghi A., Otten W., Eades, L., Roose T. &amp; Kirk G.J.D. (2019) Uranium diffusion and time-dependent adsorption-desorption in soil: a model and experimental testing of the model. Eur. J. Soil Sci., doi: 10.1111/ejss.12814. The research was funded by NERC, Radioactive Waste Management Ltd and the Environment Agency throug...</description>
     </item>
   </channel>
 </rss>
