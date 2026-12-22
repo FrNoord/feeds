@@ -4,7 +4,13 @@
     <title>Statbel - nieuws</title>
     <link>https://statbel.fgov.be/nl/nieuws</link>
     <description>Feed gemaakt door feedtest voor Statbel - nieuws</description>
-    <lastBuildDate>Sun, 20 Dec 2026 09:44:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:59:01 GMT</lastBuildDate>
+    <item>
+      <title>Derde kwartaal 2026: afzetprijsindex in de dienstensector +1,0%</title>
+      <link>https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/prijzen/prijsindexen-voor-diensten#01a1473a84</link>
+      <guid isPermaLink="true">https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/prijzen/prijsindexen-voor-diensten#01a1473a84</guid>
+      <pubDate>Tue, 22 Dec 2026 06:59:01 GMT</pubDate>
+    </item>
     <item>
       <title>November 2026: 1.045 faillissementen</title>
       <link>https://statbel.fgov.be/nl/themas/ondernemingen/faillissementen/maandelijkse-faillissementen#dac10943a2</link>
@@ -298,12 +304,6 @@
       <link>https://statbel.fgov.be/nl/themas/bevolking/partnerschap/echtscheidingen#5f6d505b7d</link>
       <guid isPermaLink="true">https://statbel.fgov.be/nl/themas/bevolking/partnerschap/echtscheidingen#5f6d505b7d</guid>
       <pubDate>Tue, 17 Nov 2026 08:10:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>47.104 huwelijken in 2025</title>
-      <link>https://statbel.fgov.be/nl/themas/bevolking/partnerschap/huwelijken#df7bc6bb5a</link>
-      <guid isPermaLink="true">https://statbel.fgov.be/nl/themas/bevolking/partnerschap/huwelijken#df7bc6bb5a</guid>
-      <pubDate>Tue, 17 Nov 2026 08:10:29 GMT</pubDate>
     </item>
   </channel>
 </rss>
