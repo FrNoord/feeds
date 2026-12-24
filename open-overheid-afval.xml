@@ -1,71 +1,741 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
   <channel>
-    <title>Open overheid - afval, recycling, circulaire economie</title>
+    <title>Open overheid - afval, recycling, circulaire economie (zonder gemeentestukken behalve afval/grondstoffen)</title>
     <link>https://open.overheid.nl/zoeken?zoeken=afval&amp;pagina=1&amp;sort=publicatiedatum</link>
-    <description>Feed gemaakt door feedtest voor Open overheid - afval, recycling, circulaire economie</description>
-    <lastBuildDate>Wed, 23 Dec 2026 06:44:57 GMT</lastBuildDate>
+    <description>Feed gemaakt door feedtest voor Open overheid - afval, recycling, circulaire economie (zonder gemeentestukken behalve afval/grondstoffen)</description>
+    <lastBuildDate>Thu, 24 Dec 2026 06:50:05 GMT</lastBuildDate>
     <item>
-      <title>Verordening op de heffing en invordering van rioolheffing 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596392.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596392.html</guid>
+      <title>Bijlage 2 Strategische Aanpak Batterijen Voortgang Per Actie 2026</title>
+      <link>https://open.overheid.nl/details/241959e2-74c6-4f69-b0a4-69f8367ff7c2</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/241959e2-74c6-4f69-b0a4-69f8367ff7c2</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kamerbrief over Voortgang strategische aanpak batterijen 2026</title>
+      <link>https://open.overheid.nl/details/48368290-933e-4cdd-8cdb-a62a3f23a2af</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/48368290-933e-4cdd-8cdb-a62a3f23a2af</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beleidsreactie op het rapport 'De prijs van watervervuiling' van Natuur &amp; Milieu</title>
+      <link>https://open.overheid.nl/details/dc48e882-3a24-4017-9392-93e02c504bab</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/dc48e882-3a24-4017-9392-93e02c504bab</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 2 Quickscan riooloverstorten</title>
+      <link>https://open.overheid.nl/details/5c6aaa93-6c8e-48f2-8394-93804266ac44</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/5c6aaa93-6c8e-48f2-8394-93804266ac44</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 2 Notitie Reikwijdte en Detailniveau Nieuwe centrale kazerne voor ondersteunende eenheden Zeewolde</title>
+      <link>https://open.overheid.nl/details/93db4cc9-c159-433e-a0e2-4bd550b41c7a</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/93db4cc9-c159-433e-a0e2-4bd550b41c7a</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit op Woo-verzoek inclusief lijst van documenten en bijlage over dierenwelzijn inspecties varkensstallen</title>
+      <link>https://open.overheid.nl/details/5a407338-e41f-4bb2-888d-c374e03133f0</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/5a407338-e41f-4bb2-888d-c374e03133f0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Besluit, inclusief lijst van documenten en openbaar gemaakte documenten, op een verzoek om informatie over dierenwelzijn inspecties in Nederlandse varkensstallen. Specifiek, van 1 juli 2025 tot en met 31 december 2025. Het gaat om een verzoek op basis van de Wet open overheid (Woo).</description>
+    </item>
+    <item>
+      <title>Documenten bij besluit op Woo-verzoek over opleiding van IND medewerkers, uitsluitend op het vlak van asielaanvragen over afvalligheid en bekering</title>
+      <link>https://open.overheid.nl/details/ee99d405-c8c3-44d3-871e-f6fa01ccb808</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/ee99d405-c8c3-44d3-871e-f6fa01ccb808</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inventarislijst bij besluit op Woo-verzoek over opleiding van IND medewerkers, uitsluitend op het vlak van asielaanvragen over afvalligheid en bekering</title>
+      <link>https://open.overheid.nl/details/d8c2f02b-4014-4b2d-9287-fb59da583f72</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/d8c2f02b-4014-4b2d-9287-fb59da583f72</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit op het Woo-verzoek over opleiding van IND medewerkers, uitsluitend op het vlak van asielaanvragen over afvalligheid en bekering</title>
+      <link>https://open.overheid.nl/details/5ebc0b34-90f0-43dc-a14f-bcb6e0488b5d</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/5ebc0b34-90f0-43dc-a14f-bcb6e0488b5d</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Besluit op het Woo-verzoek over opleiding van IND medewerkers, uitsluitend op het vlak van asielaanvragen over afvalligheid en bekering. Het verzoek is gedaan op grond van de Wet open overheid.</description>
+    </item>
+    <item>
+      <title>32813, nr. 1607 - Algemene Borging &amp; Sturing op Private Gronden</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287152.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287152.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Algemene Borging &amp; Sturing op Private Gronden</description>
+    </item>
+    <item>
+      <title>32813, nr. 1607 - Bekostiging groene klimaatadaptatie</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287155.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287155.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Bekostiging groene klimaatadaptatie</description>
+    </item>
+    <item>
+      <title>33576, nr. 585 - Natuur in Nederland; Stand van zaken eind 2025</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287066.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287066.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Natuur in Nederland; Stand van zaken eind 2025</description>
+    </item>
+    <item>
+      <title>Antwoord op vragen van het lid Van Huidekooper over het dreigende verdwijnen van plastic melkflessen en de gevolgen voor hoogwaardige recycling</title>
+      <link>https://zoek.officielebekendmakingen.nl/ah-tk-20262027-859.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/ah-tk-20262027-859.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>32813, nr. 1608 - Reactienota Ontwerp-NAS</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287128.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287128.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reactienota Ontwerp-NAS</description>
+    </item>
+    <item>
+      <title>33009, nr. 198 - AWTI 'Weerbaar en toekomstbestendig. De kracht van stabiele grootschalige investeringen in onderzoek en innovatie'</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287088.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287088.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AWTI 'Weerbaar en toekomstbestendig. De kracht van stabiele grootschalige investeringen in onderzoek en innovatie'</description>
+    </item>
+    <item>
+      <title>32813, nr. 1608 - Nationale Klimaatadaptatiestrategie 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287126.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287126.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Nationale Klimaatadaptatiestrategie 2026</description>
+    </item>
+    <item>
+      <title>32847, nr. 1523 - Rapport `Afwegingskader renovatie of sloop-nieuwbouw`</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287180.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287180.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport `Afwegingskader renovatie of sloop-nieuwbouw`</description>
+    </item>
+    <item>
+      <title>25883, nr. 573 - Onderzoek Significant transport-, schoonmaak- en tuinbouwsector</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287164.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287164.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Onderzoek Significant transport-, schoonmaak- en tuinbouwsector</description>
+    </item>
+    <item>
+      <title>32813, nr. 1608 - Milieueffectrapport planMER</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287129.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287129.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Milieueffectrapport planMER</description>
+    </item>
+    <item>
+      <title>36868, nr. 8 - Besluit tot wijziging van het Besluit energie-audit en enkele andere besluiten</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287053.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287053.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Besluit tot wijziging van het Besluit energie-audit en enkele andere besluiten</description>
+    </item>
+    <item>
+      <title>32813, nr. 1604 - Monitor Duurzaamheid en Gezondheid</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287079.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287079.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Monitor Duurzaamheid en Gezondheid</description>
+    </item>
+    <item>
+      <title>32813, nr. 1604 - Kansen voor meer herbruikbare hulpmiddelen in de zorg Analyse van opschalingsrichtingen voor wasserij en steri</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287080.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287080.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Kansen voor meer herbruikbare hulpmiddelen in de zorg Analyse van opschalingsrichtingen voor wasserij en steri</description>
+    </item>
+    <item>
+      <title>21501-08, nr. 1066 - Beslisnota bij het verslag van een schriftelijk overleg over o.a. de geannoteerde Agenda Milieuraad 11 december 2026 (Kamerstuk 21501-08-1065)</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287061.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287061.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Beslisnota bij het verslag van een schriftelijk overleg over o.a. de geannoteerde Agenda Milieuraad 11 december 2026 (Kamerstuk 21501-08-1065)</description>
+    </item>
+    <item>
+      <title>32813, nr. 1606 - Sociaal klimaatplan (artikel 6 lid 7)</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287161.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287161.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Sociaal klimaatplan (artikel 6 lid 7)</description>
+    </item>
+    <item>
+      <title>33118, nr. 349 - Ontwerpverzamelbesluit Omgevingswet IenW externe veiligheid</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287046.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287046.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ontwerpverzamelbesluit Omgevingswet IenW externe veiligheid</description>
+    </item>
+    <item>
+      <title>32813, nr. 1604 - Succesverhalen Zo verduurzaamt de Green Deal de zorgsector</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287078.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287078.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Succesverhalen Zo verduurzaamt de Green Deal de zorgsector</description>
+    </item>
+    <item>
+      <title>32813, nr. 1608 - Nationaal Uitvoeringsprogramma klimaatadaptatie 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287127.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287127.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Nationaal Uitvoeringsprogramma klimaatadaptatie 2026</description>
+    </item>
+    <item>
+      <title>32813, nr. 1607 - Handreiking Groen in en om de Stad 2.0</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287148.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287148.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Handreiking Groen in en om de Stad 2.0</description>
+    </item>
+    <item>
+      <title>32813, nr. 1604 - Eindbeeld – VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 20242026</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287077.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287077.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Eindbeeld – VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 20242026</description>
+    </item>
+    <item>
+      <title>32813, nr. 1604 - Resultaten Programma Duurzaamheid en Gezondheid</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287076.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287076.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Resultaten Programma Duurzaamheid en Gezondheid</description>
+    </item>
+    <item>
+      <title>35123, nr. 48 - Rapport InvestNL Voortgangsverslag 2025</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1287092.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1287092.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport InvestNL Voortgangsverslag 2025</description>
+    </item>
+    <item>
+      <title>Ontwerp Waterbeheerprogramma Waterschap Drents Overijsselse Delta 2028-2033</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-34140.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-34140.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-601137.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-601137.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Bernheze 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599818.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599818.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing en reinigingsrecht Meierijstad 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-601055.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-601055.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regeling van de Minister van Sociale Zaken en Werkgelegenheid van 14 december 2026, nr. 2026-0000434810, tot het verstrekken van subsidies voor duurzame inzetbaarheid bij belastende werkzaamheden (Subsidieregeling duurzaam aanpakken belastende werkzaamheden) WGK 28438]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-45244.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-45244.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tarievenbesluit bedrijfsafval en gevaarlijk afval</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596667.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596667.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599614.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599614.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027 Berg en Dal</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599507.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599507.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AANWIJZINGSBESLUIT AFVALSTOFFENVERORDENING WAALWIJK 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595658.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595658.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tarieventabel 2027 behorende bij de 'Verordening afvalstoffenheffing Oldambt 2027'</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597798.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597798.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Drimmelen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599146.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599146.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening Afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599407.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599407.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van de raad van de gemeente Aalsmeer tot vaststelling van de Verordening afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-600909.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-600909.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595213.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595213.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening van de raad van de gemeente Edam-Volendam houdende de vaststelling van regels over de heffing en invordering van afvalstoffenheffing (Verordening afvalstoffenheffing Edam-Volendam 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-545707.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-545707.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596772.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596772.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594528.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594528.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening van de raad van de gemeente Edam-Volendam houdende de vaststelling van regels over de heffing en invordering van reinigingsrechten (Verordening reinigingsrechten Edam-Volendam 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-545468.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-545468.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsheffingen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599587.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599587.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593326.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593326.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Leudal 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595587.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595587.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>VERORDENING OP DE HEFFING EN INVORDERING VAN AFVALSTOFFENHEFFING 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-600386.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-600386.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing Goeree-Overflakkee 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-600848.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-600848.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-598544.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-598544.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van de afvalstoffenheffing gemeente Landsmeer 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-601494.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-601494.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Ommen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-601075.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-601075.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing gemeente Oldambt 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597782.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597782.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening verontreinigingsheffing Aa en Maas 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33918.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33918.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening Afvalstoffenheffing Uithoorn 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599305.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599305.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Laarbeek 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-601385.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-601385.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten Eijsden-Margraten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599962.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599962.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van het dagelijks bestuur van stadsdeel Zuidoost tot het aanwijzen en opheffen van afvalinzamellocaties nabij Kralenbeek 66 en Kralenbeek 371</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597193.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597193.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Brunssum 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594027.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594027.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593721.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593721.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beleidsplan afvalbakken 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-601198.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-601198.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing en reinigingsrechten Gulpen-Wittem 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599533.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599533.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Zandvoort 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599398.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599398.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Zeeuwse Omgevingsvisie</title>
+      <link>https://zoek.officielebekendmakingen.nl/prb-2026-22308.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/prb-2026-22308.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit tot wijziging Uitvoeringsbesluit Afvalstoffenverordening gemeente Groningen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597956.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597956.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Algemene verordening recreatieschap Geestmerambacht 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/bgr-2026-3224.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/bgr-2026-3224.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van de watersysteemheffing Aa en Maas 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33917.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33917.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing gemeente Baarn 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594092.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594092.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Afvalstoffenverordening gemeente Oost Gelre</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-598230.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-598230.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van zuiveringsrechten waterschap Aa en Maas 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33920.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33920.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Herstelbesluit tot vaststelling containerlocaties inzameling Bio-afval Lloydkwartier, 23 december 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-600019.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-600019.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van reinigingsrecht 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-601392.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-601392.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van de zuiveringsheffing Aa en Maas 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33919.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33919.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Stede Broec 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599731.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599731.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit tijdelijke aanwijzing Waardlanden B.V. als inzamelaar van huishoudelijk restafval op de Veense Put en tijdelijke beperking van het uitsluitend recht van de gemeente Breda</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597749.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597749.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemeenschappelijke regeling samenwerking waterschappen Hunze en Aa’s en Noorderzijlvest 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33992.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33992.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595487.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595487.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595785.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595785.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemeente Rhenen - Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594347.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594347.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kader Huishoudelijke Grond- en Afvalstoffen 2026-2030</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597598.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597598.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Uitvoeringsbesluit Afvalstoffenverordening 2027 gemeente Woensdrecht</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599641.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599641.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 3 Eindrapport Tussentijdse evaluatie Material Independence &amp; Circular Batteries</title>
+      <link>https://open.overheid.nl/details/fe9a9b26-ce10-409c-8885-2ba5535cb871</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/fe9a9b26-ce10-409c-8885-2ba5535cb871</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 1 Beslisnota bij Kamerbrief over Voortgang strategische aanpak batterijen 2026</title>
+      <link>https://open.overheid.nl/details/038148e5-0ebb-4d8a-8b86-b9232129bb9b</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/038148e5-0ebb-4d8a-8b86-b9232129bb9b</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jaarverslag VTH 2025</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592304.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592304.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van onroerende-zaakbelastingen Vught 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591904.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591904.html</guid>
+      <title>Verordening op de heffing en de invordering van leges gemeente Twenterand 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596731.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596731.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Besluit van de raad van de gemeente Noordenveld tot vaststelling van de Verordening op de heffing en de invordering van leges Noordenveld 2027 (Legesverordening Noordenveld 2027)</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-598703.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-598703.html</guid>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597403.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597403.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Besluit op Woo-verzoek over ongedierte bij specifiek bedrijf</title>
-      <link>https://open.overheid.nl/details/c46063d1-1da7-4b9a-961d-387347669e3a</link>
-      <guid isPermaLink="true">https://open.overheid.nl/details/c46063d1-1da7-4b9a-961d-387347669e3a</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Besluit, inclusief openbaar gemaakte documenten, op een verzoek om informatie over ongedierte bij een specifiek bedrijf in de periode van 1 maart 2026 tot en met 12 mei 2026. Het gaat om een verzoek op basis van de Wet open overheid (Woo).</description>
-    </item>
-    <item>
-      <title>Conceptbeleidsbesluit AM kaderbesluit MRB 19 november 2026</title>
-      <link>https://open.overheid.nl/details/0d41fb1c-b791-4922-94b3-19779cd2bbc7</link>
-      <guid isPermaLink="true">https://open.overheid.nl/details/0d41fb1c-b791-4922-94b3-19779cd2bbc7</guid>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing gemeente Lansingerland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596127.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596127.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Besluit op Woo-verzoek inclusief lijst van documenten en bijlage over inspectiegegevens en productiedata pluimveeslachterij</title>
-      <link>https://open.overheid.nl/details/fdee4db6-b7f2-47b0-bd4f-70e39b275fc4</link>
-      <guid isPermaLink="true">https://open.overheid.nl/details/fdee4db6-b7f2-47b0-bd4f-70e39b275fc4</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Besluit, inclusief lijst van documenten en openbaar gemaakte documenten, op een verzoek om informatie over de werkuren van NVWA-inspecteurs, het aantal geslachte eenden, de bandsnelheid in het productieproces en alle officiële documenten (zoals verslagen, rapporten, waarschuwingen en sancties) van de NVWA-inspecties​⁠⁠​​​​​​​​⁠​⁠​⁠​⁠⁠​​⁠​​⁠⁠​​​⁠​​​​​⁠​⁠​​⁠⁠​⁠​⁠​​​​​⁠​⁠​​⁠​. Specifiek, van1 juli 2026 tot en met 12 oktober 2026. Het gaat om een verzoek op basis van de Wet open overheid (Woo).</description>
-    </item>
-    <item>
-      <title>37020-XII, nr. 69 - Vaststelling van de begrotingsstaten van het Ministerie van Infrastructuur en Waterstaat (XII) voor het jaar 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/kst-37020-XII-69.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/kst-37020-XII-69.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Vaststelling van de begrotingsstaten van het Ministerie van Infrastructuur en Waterstaat (XII) voor het jaar 2027; Amendement; Amendement van het lid Wiersma over een structurele aanpak van foutaansluitingen op de riolering</description>
-    </item>
-    <item>
-      <title>Omgevingsplan gemeente Woensdrecht - eerste thematische wijziging omgevingsplan</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599224.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599224.html</guid>
+      <title>Financiële verordening gemeente Roermond 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597211.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597211.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Omgevingsvisie Urk</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599165.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599165.html</guid>
+      <title>Grondstoffenbeleidsplan 2026-2035</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-598075.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-598075.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Uitvoeringsprogramma fysieke leefomgeving 2027, inclusief jaarverslag 2026</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596194.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596194.html</guid>
+      <title>Beleidsregels maatschappelijke ondersteuning Leiden 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591528.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591528.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van onroerende-zaakbelastingen Druten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596326.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596326.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening onroerende zaakbelastingen Beverwijk 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597270.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597270.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van onroerendezaakbelastingen gemeente Oldebroek 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596854.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596854.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van onroerende-zaakbelastingen Roermond 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-568657.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-568657.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van belastingen op roerende woon en bedrijfsruimten Sittard-Geleen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597147.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597147.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Incassoreglement gemeentelijke belastingen Zoetermeer 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595723.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595723.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regeling kwijtschelding gemeentelijke belastingen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597030.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597030.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van leges Leiderdorp 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589616.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589616.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van leges Beek 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596944.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596944.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van rioolheffing Heiloo 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597990.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597990.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Organisatiebesluit gemeente Overbetuwe 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592904.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592904.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inkoop- en Aanbestedingsbeleid gemeente Roermond 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597354.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597354.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Omgevingsprogramma laadinfrastructuur</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592625.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592625.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wijziging Omgevingsplan gemeente Eindhoven - ontwikkeling Muzenlaan</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-601309.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-601309.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Documenten bij besluit op Woo-verzoek over EU-klimaatdoel 2040</title>
+      <link>https://open.overheid.nl/details/d678b382-17a8-4da9-b426-d2a4ed403860</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/d678b382-17a8-4da9-b426-d2a4ed403860</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Openbaar gemaakte documenten bij een besluit op een verzoek om informatie over de totstandkoming van het EU-klimaatdoel voor 2040 en de positie van landbouw, voedsel, landgebruik en veehouderij binnen dit dossier. Specifiek, over de periode van 1 november 2023 tot en met 31 maart 2026.</description>
+    </item>
+    <item>
+      <title>Grensverleggend of mooi meegenomen?</title>
+      <link>https://open.overheid.nl/details/831c52c9-040f-4451-bc55-afa72ae029ee</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/831c52c9-040f-4451-bc55-afa72ae029ee</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Evaluatie van de subsidieregeling Support international business (SIB) over de jaren 2022-2025.</description>
+    </item>
+    <item>
+      <title>Handhavingsbeleid onder de Omgevingswet</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33649.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33649.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inkoop- en aanbestedingsbeleid Gemeente Valkenburg aan de Geul 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596516.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596516.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beleidsregels Wet Bibob gemeente Houten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589498.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589498.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Subsidieregeling ‘Groene Cheque 2027-2028’</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592197.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592197.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Subsidieregeling ‘Samen Duurzaam Dinkelland 2027-2028’</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592256.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592256.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regeling van de Minister van Volkshuisvesting en Ruimtelijke Ordening van 10 december 2026, nr. 2026-0000640541 tot wijziging van de Omgevingsregeling in verband met het stellen van voorschriften voor het berekenen van woningequivalenten en de betaalbaarheid van de warmtetransitie voor eindgebruikers, alsmede met het aanwijzen van gebieden voor vergevorderde projecten [Keten-ID WGK010406]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-46054.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-46054.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Omgevingsplan gemeente Bronckhorst - Veegplan 2026-1</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-600652.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-600652.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -75,21 +745,21 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Uitvoeringsprogramma fysieke leefomgeving 2027, inclusief jaarverslag 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596194.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596194.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Omgevingsvisie Urk</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599165.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599165.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Verordening op de heffing en de invordering van onroerende-zaakbelastingen Stein 2027</title>
       <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597253.html</link>
       <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597253.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Verordening op de heffing en de invordering van onroerendezaakbelastingen 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596200.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596200.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Verordening Bedrijveninvesteringszone vastgoed centrum Sittard 2027 t/m 2029</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597150.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597150.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -100,51 +770,78 @@
       <description>Dit is een adviesaanvraag vanuit het ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK) aan het Interprovinciaal Overleg (IPO) omtrent het conceptbesluit tot wijziging van de Omgevingsregeling i.v.m. de implementatie van de Richtlijn energieprestatie gebouwen EPBD IV (tweede tranche).</description>
     </item>
     <item>
-      <title>VERORDENING LEGES 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591689.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591689.html</guid>
+      <title>Verordening Bedrijveninvesteringszone vastgoed centrum Sittard 2027 t/m 2029</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597150.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597150.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596296.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596296.html</guid>
+      <title>Verordening op de heffing en de invordering van onroerendezaakbelastingen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596200.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596200.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van rioolheffing Stein 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597252.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597252.html</guid>
+      <title>Omgevingsplan gemeente Woensdrecht - eerste thematische wijziging omgevingsplan</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-599224.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-599224.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Legesverordening De Ronde Venen 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591727.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591727.html</guid>
+      <title>Besluit van de raad van de gemeente Noordenveld tot vaststelling van de Verordening op de heffing en de invordering van leges Noordenveld 2027 (Legesverordening Noordenveld 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-598703.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-598703.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Besluit van de raad van de gemeente Noordenveld tot het vaststellen van de Verordening op de heffing en de invordering van reinigingsrechten Noordenveld 2027 (Verordening reinigingsrechten Noordenveld 2027)</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597924.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597924.html</guid>
+      <title>Verordening op de heffing en de invordering van onroerende-zaakbelastingen Vught 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591904.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591904.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596196.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596196.html</guid>
+      <title>Verordening op de heffing en invordering van rioolheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596392.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596392.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening afvalstoffenheffing 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594692.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594692.html</guid>
+      <title>Besluit op Woo-verzoek over ongedierte bij specifiek bedrijf</title>
+      <link>https://open.overheid.nl/details/c46063d1-1da7-4b9a-961d-387347669e3a</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/c46063d1-1da7-4b9a-961d-387347669e3a</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Besluit, inclusief openbaar gemaakte documenten, op een verzoek om informatie over ongedierte bij een specifiek bedrijf in de periode van 1 maart 2026 tot en met 12 mei 2026. Het gaat om een verzoek op basis van de Wet open overheid (Woo).</description>
+    </item>
+    <item>
+      <title>37020-XII, nr. 69 - Vaststelling van de begrotingsstaten van het Ministerie van Infrastructuur en Waterstaat (XII) voor het jaar 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/kst-37020-XII-69.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/kst-37020-XII-69.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Vaststelling van de begrotingsstaten van het Ministerie van Infrastructuur en Waterstaat (XII) voor het jaar 2027; Amendement; Amendement van het lid Wiersma over een structurele aanpak van foutaansluitingen op de riolering</description>
+    </item>
+    <item>
+      <title>Besluit op Woo-verzoek inclusief lijst van documenten en bijlage over inspectiegegevens en productiedata pluimveeslachterij</title>
+      <link>https://open.overheid.nl/details/fdee4db6-b7f2-47b0-bd4f-70e39b275fc4</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/fdee4db6-b7f2-47b0-bd4f-70e39b275fc4</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Besluit, inclusief lijst van documenten en openbaar gemaakte documenten, op een verzoek om informatie over de werkuren van NVWA-inspecteurs, het aantal geslachte eenden, de bandsnelheid in het productieproces en alle officiële documenten (zoals verslagen, rapporten, waarschuwingen en sancties) van de NVWA-inspecties​⁠⁠​​​​​​​​⁠​⁠​⁠​⁠⁠​​⁠​​⁠⁠​​​⁠​​​​​⁠​⁠​​⁠⁠​⁠​⁠​​​​​⁠​⁠​​⁠​. Specifiek, van1 juli 2026 tot en met 12 oktober 2026. Het gaat om een verzoek op basis van de Wet open overheid (Woo).</description>
+    </item>
+    <item>
+      <title>Conceptbeleidsbesluit AM kaderbesluit MRB 19 november 2026</title>
+      <link>https://open.overheid.nl/details/0d41fb1c-b791-4922-94b3-19779cd2bbc7</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/0d41fb1c-b791-4922-94b3-19779cd2bbc7</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Beleidsregels voor de automatische incasso van de gemeentelijke belastingen HBEL Belastingen 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597058.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597058.html</guid>
+      <title>VERORDENING RIOOLAANSLUITRECHT 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591607.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591607.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ontwerpwijzigingsbesluit omgevingsplan gemeente Aalten, kern Bredevoort</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-600406.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-600406.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -155,33 +852,9 @@
       <description>Handhaving milieuwetgeving; Verslag van een commissiedebat; Verslag van een commissiedebat, gehouden op 3 september 2026, over Selibon</description>
     </item>
     <item>
-      <title>Ontwerpwijzigingsbesluit omgevingsplan gemeente Aalten, kern Bredevoort</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-600406.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-600406.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>VERORDENING RIOOLAANSLUITRECHT 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591607.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591607.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Verordening op de heffing en invordering onroerende-zaakbelastingen 2027</title>
       <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596412.html</link>
       <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596412.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Verordening op de heffing en de invordering van onroerendezaakbelastingen 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591680.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591680.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Legesverordening 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597047.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597047.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -191,124 +864,1619 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van onroerende-zaakbelastingen Roermond 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-568657.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-568657.html</guid>
+      <title>Legesverordening 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597047.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597047.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van onroerendezaakbelastingen gemeente Oldebroek 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596854.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596854.html</guid>
+      <title>Verordening op de heffing en de invordering van onroerendezaakbelastingen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591680.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591680.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening onroerende zaakbelastingen Beverwijk 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597270.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597270.html</guid>
+      <title>Beleidsregels voor de automatische incasso van de gemeentelijke belastingen HBEL Belastingen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597058.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597058.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van belastingen op roerende woon en bedrijfsruimten Sittard-Geleen 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597147.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597147.html</guid>
+      <title>Verordening op de heffing en de invordering van rioolheffing Stein 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597252.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597252.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van leges Leiderdorp 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589616.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589616.html</guid>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596296.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596296.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Regeling kwijtschelding gemeentelijke belastingen 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597030.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597030.html</guid>
+      <title>VERORDENING LEGES 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591689.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591689.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Incassoreglement gemeentelijke belastingen Zoetermeer 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595723.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595723.html</guid>
+      <title>Legesverordening De Ronde Venen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591727.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591727.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van onroerende-zaakbelastingen Druten 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596326.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596326.html</guid>
+      <title>Verordening afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594692.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594692.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596196.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596196.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van de raad van de gemeente Noordenveld tot het vaststellen van de Verordening op de heffing en de invordering van reinigingsrechten Noordenveld 2027 (Verordening reinigingsrechten Noordenveld 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597924.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597924.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>VERORDENING AFVALSTOFFENHEFFING 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591642.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591642.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597403.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597403.html</guid>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597655.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597655.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en de invordering van leges gemeente Twenterand 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596731.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596731.html</guid>
+      <title>Aanwijzingsbesluit locaties GFE-verzamelvoorzieningen</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592939.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592939.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Jaarverslag VTH 2025</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592304.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592304.html</guid>
+      <title>Verordening op de heffing en de invordering van de afvalstoffenheffing gemeente Twenterand 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596714.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596714.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Verordening op de heffing en invordering van afvalstoffenheffing gemeente Lansingerland 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596127.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596127.html</guid>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596688.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596688.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Beleidsregels maatschappelijke ondersteuning Leiden 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591528.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591528.html</guid>
+      <title>Uitvoeringsbesluit huishoudelijk afval gemeente Meerssen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595777.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595777.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Grondstoffenbeleidsplan 2026-2035</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-598075.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-598075.html</guid>
+      <title>Besluit van de raad van de gemeente Noordenveld tot vaststelling van de Verordening op de heffing en de invordering van afvalstoffenheffing Noordenveld 2027 (Verordening afvalstoffenheffing Noordenveld 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597878.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597878.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Financiële verordening gemeente Roermond 2026</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597211.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597211.html</guid>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten Druten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596340.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596340.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Beleidsregels Wet Bibob gemeente Houten 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589498.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589498.html</guid>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Leiden 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592108.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592108.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Inkoop- en aanbestedingsbeleid Gemeente Valkenburg aan de Geul 2027</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596516.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596516.html</guid>
+      <title>Regeling van de Staatssecretaris van Financiën van 22 december 2026 tot wijziging van onder meer enige uitvoeringsregelingen op het gebied van belastingen en toeslagen (Eindejaarsregeling 2026)</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-43531.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-43531.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Handhavingsbeleid onder de Omgevingswet</title>
-      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33649.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33649.html</guid>
+      <title>Verordening op de heffing en invordering van de afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597900.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597900.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Subsidieregeling ‘Groene Cheque 2027-2028’</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592197.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592197.html</guid>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Noordwijk 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596801.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596801.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Omgevingsplan gemeente Bronckhorst - Veegplan 2026-1</title>
-      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-600652.html</link>
-      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-600652.html</guid>
+      <title>Verordening afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596968.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596968.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aanwijzingsbesluit locaties ondergrondse containers diverse locaties</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592582.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592582.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beleidsregels financiële zekerheid Omgevingswet 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/prb-2026-21762.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/prb-2026-21762.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsheffingen Noord-Beveland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596769.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596769.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijstellingsregeling belastingen van rechtsverkeer, accijns, belasting van personenauto’s en motorrijwielen, motorrijtuigenbelasting, belastingen op milieugrondslag, de Provinciewet en de Belastingwet BES 2027 (Bijstellingsregeling indirecte belastingen, de Provinciewet en de Belastingwet BES 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-41510.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-41510.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Stein 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597266.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597266.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van Afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596379.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596379.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aanwijzingsbesluit locaties ondergrondse containers Warmenhuizen</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592636.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592636.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Heiloo 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597996.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597996.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aanwijzingsbesluit locatie ondergrondse containers St. Catharinaweg te Mierlo</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597422.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597422.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing invordering van afvalstoffenheffing en reinigingsrechten Westerkwartier 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596225.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596225.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing gemeente Oldebroek 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596855.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596855.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Vught 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591909.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591909.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten Leiderdorp 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589527.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589527.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597048.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597048.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van de Afvalstoffenheffing en Reinigingsrechten Terschelling 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596396.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596396.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wijzigingsbesluit Waterschapsverordening Amstel, Gooi en Vecht</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33655.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33655.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>data_onderzoek_upv_meubels</title>
+      <link>https://open.rijkswaterstaat.nl/publish/pages/235395/data_onderzoek_upv_meubels.pdf</link>
+      <guid isPermaLink="true">https://open.rijkswaterstaat.nl/publish/pages/235395/data_onderzoek_upv_meubels.pdf</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Castricum 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597615.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597615.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten Midden-Delfland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596449.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596449.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Beek 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596940.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596940.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten Meerssen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-532602.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-532602.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Roermond 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-568662.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-568662.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van de afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591652.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591652.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 3 KRM Monitoringsprogramma</title>
+      <link>https://open.overheid.nl/details/510a1d4f-ca46-4f6c-bd4a-469e7bf828e5</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/510a1d4f-ca46-4f6c-bd4a-469e7bf828e5</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Antwoorden op Kamervragen over de vloedgolf van PFAS door de groei van de AI-industrie en datacenters</title>
+      <link>https://open.overheid.nl/details/7963dccb-7219-40cf-8455-1979a8039e49</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/7963dccb-7219-40cf-8455-1979a8039e49</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van rioolheffing gemeente Aalten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595030.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595030.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van onroerende-zaakbelastingen Lisse 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-586879.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-586879.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593148.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593148.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de zuiveringsheffing en verontreinigingsheffing Wetterskip Fryslân 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33599.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33599.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590500.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590500.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ontwerp wijziging omgevingsplan gemeente Eindhoven - Genderhof</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-597928.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-597928.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Subsidieregeling Vooruitmakers Zuidwest-Friesland 2027-2029</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595427.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595427.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inkoop- en aanbestedingsbeleid 2026 - 2030</title>
+      <link>https://zoek.officielebekendmakingen.nl/bgr-2026-3156.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/bgr-2026-3156.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wijziging Omgevingsplan gemeente Peel en Maas - Deelgebied Kempstraat 36 Egchel</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590804.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590804.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit kwijtscheldingsregels Hillegom 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-586920.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-586920.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening financieel beleid, beheer en organisatie 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594983.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594983.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van rioolheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590541.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590541.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van Gedeputeerde Staten van Utrecht van 8 december 2026, UTSP-813834306-1695, houdende nadere regels op grond van de Algemene subsidieverordening provincie Utrecht 2022 (Subsidieregeling Vitale Kernen provincie Utrecht 2027–2030)</title>
+      <link>https://zoek.officielebekendmakingen.nl/prb-2026-21843.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/prb-2026-21843.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening bedrijveninvesteringszone Hessenpoort 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-588661.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-588661.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten Hillegom 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-586913.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-586913.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regeling van de Minister van Klimaat en Groene Groei van 17 december 2026, nr. IenW/BSK-2026/13965, houdende regels ter uitvoering van de EU-verordening ecologisch ontwerp duurzame producten (Uitvoeringsregeling EU-verordening ecologisch ontwerp duurzame producten)</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-43371.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-43371.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing en reinigingsrechten Echt-Susteren 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593876.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593876.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Legesverordening Peel en Maas 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593423.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593423.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beleidsregels maatschappelijke ondersteuning gemeente Urk 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595544.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595544.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 2 Nationaal Uitvoeringsprogramma klimaatadaptatie 2026</title>
+      <link>https://open.overheid.nl/details/9932429a-94f4-4d06-8047-0b923649850e</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/9932429a-94f4-4d06-8047-0b923649850e</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 3 Reactienota Ontwerp-NAS</title>
+      <link>https://open.overheid.nl/details/e62cbc74-6dc6-4682-b504-d9aa29f3db0a</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/e62cbc74-6dc6-4682-b504-d9aa29f3db0a</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening vergoeding inzameling oud papier en karton gemeente Tynaarlo 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593247.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593247.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 1 Nationale Klimaatadaptatiestrategie 2026</title>
+      <link>https://open.overheid.nl/details/f269e176-a32f-43ee-ac56-130e83fe58ff</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/f269e176-a32f-43ee-ac56-130e83fe58ff</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 1 Samengevoegde beslisnotas bij Kamerbrief over Ontwerp-NWP, SGBP, ORBP en BOG</title>
+      <link>https://open.overheid.nl/details/c6ac3f69-a111-4c89-947d-31a88c686091</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/c6ac3f69-a111-4c89-947d-31a88c686091</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Dreigingsbeeld Terrorisme Nederland december 2026</title>
+      <link>https://open.overheid.nl/details/c8321ad7-b7ad-443d-9892-edb6f3dec602</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/c8321ad7-b7ad-443d-9892-edb6f3dec602</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Dreigingsbeeld Terrorisme Nederland (DTN) van de Nationaal Coördinator Terrorismebestrijding en Veiligheid (NCTV). Het DTN geeft inzicht in het actuele dreigingsbeeld in Nederland en de ontwikkelingen en factoren die het meest bepalend zijn voor dit beeld.</description>
+    </item>
+    <item>
+      <title>Documenten bij besluit Woo-verzoek drones in haven Rotterdam</title>
+      <link>https://open.overheid.nl/details/a3b50e1b-d0ff-4dc2-828b-f4104ab20b9f</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/a3b50e1b-d0ff-4dc2-828b-f4104ab20b9f</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Openbaar gemaakte documenten na een verzoek om documenten over ongewenste, onverklaarbare of verdachte droneactiviteit in of nabij het luchtruim boven de Rotterdamse haven en de correspondentie met Luchtverkeersleiding Nederland (LVNL) over dit onderwerp. Het gaat om een verzoek op basis van de Wet open overheid (Woo).</description>
+    </item>
+    <item>
+      <title>Wet van 16 december 2026 tot wijziging van enkele belastingwetten en enige andere wetten (Belastingplan 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/stb-2026-484.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stb-2026-484.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wet van 16 december 2026, houdende wijziging van enkele belastingwetten en enige andere wetten (Overige fiscale maatregelen 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/stb-2026-485.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stb-2026-485.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Vaststelling Omgevingsvisie provincie Gelderland</title>
+      <link>https://zoek.officielebekendmakingen.nl/prb-2026-22007.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/prb-2026-22007.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wijziging Omgevingsplan gemeente Leudal - deelgebied Woonkernen</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589030.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589030.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Omgevingsplan gemeente Beekdaelen</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593603.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593603.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Vaardigheden en arbeidsmarktpotentie van ontheemde Oekrainers in Nederland</title>
+      <link>https://open.overheid.nl/details/7f4e86e1-ccce-481e-8941-fab7bd8d7d6f</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/7f4e86e1-ccce-481e-8941-fab7bd8d7d6f</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Het rapport bevat een regionale verdieping van de 'Landelijke analyse van vaardigheden en competenties - Ontheemde Oekraïners in Nederland' in Groningen Amersfoort en Leiden.</description>
+    </item>
+    <item>
+      <title>Omgevingsvisie Simpelveld, Samen maken we morgen!</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-596934.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-596934.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593071.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593071.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>32813, nr. 1578 - Kabinetsaanpak Klimaatbeleid</title>
+      <link>https://zoek.officielebekendmakingen.nl/kst-32813-1578.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/kst-32813-1578.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Kabinetsaanpak Klimaatbeleid; Brief regering; Voortgang waterstofbeleid</description>
+    </item>
+    <item>
+      <title>Wijziging Omgevingsvisie provincie Utrecht 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/prb-2026-21965.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/prb-2026-21965.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening kwijtschelding gemeentelijke belastingen Valkenswaard</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593905.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593905.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van leges gemeente Nijmegen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595219.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595219.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Uitstel beantwoording vragen van het lid Zalinyan over zwerfafval</title>
+      <link>https://zoek.officielebekendmakingen.nl/ah-tk-20262027-792.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/ah-tk-20262027-792.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>32813, nr. 1602 - SEO Rapport Brede welvaart analyse energietransitie woningen</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1286817.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1286817.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SEO Rapport Brede welvaart analyse energietransitie woningen</description>
+    </item>
+    <item>
+      <title>32813, nr. 1602 - Rapport IBO energietransitie van de woningvoorraad</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1286818.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1286818.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport IBO energietransitie van de woningvoorraad</description>
+    </item>
+    <item>
+      <title>Besluit van 16 december 2026, houdende wijziging van het Besluit bouwwerken leefomgeving, het Besluit kwaliteit leefomgeving, het Besluit toegelaten instellingen volkshuisvesting 2015 en het Omgevingsbesluit in verband met de versterking van de regie op de volkshuisvesting (Besluit versterking regie volkshuisvesting) [KetenID WG 25231]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stb-2026-483.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stb-2026-483.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beslisnota's bij Kamerbrief over Mariene Strategie Deel 2: KRM Monitoringprogramma 2026</title>
+      <link>https://open.overheid.nl/details/45aa60c9-ff0f-4bf9-9fa5-86aa31ec9f90</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/45aa60c9-ff0f-4bf9-9fa5-86aa31ec9f90</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In een beslisnota staat achtergrondinformatie die bewindspersonen gebruiken bij de besluitvorming over een Kamerstuk.</description>
+    </item>
+    <item>
+      <title>Kamerbrief over Mariene Strategie Deel 2: KRM Monitoringprogramma 2026</title>
+      <link>https://open.overheid.nl/details/8daaa447-f63b-44cb-b3d4-048b33fecbbf</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/8daaa447-f63b-44cb-b3d4-048b33fecbbf</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Minister Karremans (IenW) stuurt de Tweede Kamer de actualisatie van het KRM Monitoringprogramma 2026. KRM staat voor de Europese Kaderrichtlijn Mariene Strategie. Hij geeft hierbij een toelichting. Daarnaast stuurt hij de Reactienota Ontwerp Mariene Strategie deel 2.</description>
+    </item>
+    <item>
+      <title>Reactienota Ontwerp Mariene Strategie deel 2</title>
+      <link>https://open.overheid.nl/details/f8793d17-795e-44de-95e4-ca804960bfc7</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/f8793d17-795e-44de-95e4-ca804960bfc7</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>De nota bevat de kabinetsreactie op de zienswijzen over het Ontwerp KRM Monitoringprogramma. KRM staat voor de Europese Kaderrichtlijn Mariene Strategie.</description>
+    </item>
+    <item>
+      <title>Kamerbrief met beleidsreactie op rapport drinkwaterkwaliteit 2025</title>
+      <link>https://open.overheid.nl/details/7855101d-8b5f-4aa3-8811-600c48126022</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/7855101d-8b5f-4aa3-8811-600c48126022</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Minister Karremans (IenW) stuurt de Tweede Kamer het rapport 'Drinkwaterkwaliteit 2025' van de Inspectie Leefomgeving en Transport (ILT). Hij geeft zijn beleidsreactie.</description>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593180.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593180.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de watersysteemheffing Wetterskip Fryslân 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33598.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33598.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regeling van de Minister van Klimaat en Groene Groei van 15 december 2026, nr. WJZ/108975723, tot wijziging van de Regeling garanties van oorsprong in verband met het vaststellen voor 2027 van tarieven en het percentage duurzame elektriciteit en enkele overige wijzigingen</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-44556.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-44556.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nadere regels tegemoetkoming onvermijdbaar medisch afval gemeente Heerenveen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-587947.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-587947.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van 16 december 2026 tot wijziging van enige uitvoeringsbesluiten op het gebied van de belastingen en enige andere besluiten (Eindejaarsbesluit 2026)</title>
+      <link>https://zoek.officielebekendmakingen.nl/stb-2026-492.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stb-2026-492.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Antwoord op vragen van het lid Van Meijeren over de veiligheid van en het toezicht op de laboratoria van het RIVM</title>
+      <link>https://zoek.officielebekendmakingen.nl/ah-tk-20262027-788.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/ah-tk-20262027-788.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsheffingen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592931.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592931.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Het verbeteren van het statiegeld- en zwerfafvalbeleid.</title>
+      <link>https://zoek.officielebekendmakingen.nl/kv-tk-2026Z28986.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/kv-tk-2026Z28986.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594831.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594831.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ontwerpbesluit tot wijziging containerlocatie in de wijk Bloemhof (gebied Feijenoord)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590701.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590701.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Uitgeest 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589703.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589703.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening zuiveringsrechten Wetterskip Fryslân 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33597.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33597.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593139.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593139.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing Amersfoort 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593278.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593278.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering verontreinigingsheffing waterschap Brabantse Delta 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33557.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33557.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Actualisatie 2026-2 Omgevingsverordening Overijssel</title>
+      <link>https://zoek.officielebekendmakingen.nl/prb-2026-21986.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/prb-2026-21986.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van het dagelijks bestuur van stadsdeel Zuid tot het aanwijzen en opheffen van containerplekken in Rijnbuurt West</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589663.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589663.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-588277.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-588277.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Milieueffectrapport planMER Nationale Klimaatadaptatiestrategie 2026</title>
+      <link>https://open.overheid.nl/details/02b130cb-8d53-41b2-b52f-02ae725f1dcd</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/02b130cb-8d53-41b2-b52f-02ae725f1dcd</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Het rapport bevat de planmilieueffectrapportage (planMER) voor de Nationale Klimaatadaptatiestrategie 2026. De uitvoering gebeurde in 2 fasen. Fase 1 betreft het vooronderzoek naar de milieueffecten. In fase 2 lag de nadruk op het maken van strategische keuzes en het afwegen van alternatieven</description>
+    </item>
+    <item>
+      <title>31409, nr. 510 - Zee- en binnenvaart</title>
+      <link>https://zoek.officielebekendmakingen.nl/kst-31409-510.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/kst-31409-510.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zee- en binnenvaart; Verzamelbrief Maritieme Zaken</description>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593342.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593342.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten gemeente Nijmegen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595255.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595255.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tijdelijke regeling van de Staatssecretaris van Economische Zaken en Klimaat van 10 december 2026, nr. WJZ/107980780, houdende regels voor het verstrekken van een eenmalige specifieke uitkering voor gebiedsinvesteringen voor hoogspanningsprojecten op land 110/150 kV (Regeling gebiedsinvesteringen hoogspanning op land 110/150 kV) [KetenID WGK29377]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-43917.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-43917.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening watersysteemheffing Hoogheemraadschap Hollands Noorderkwartier 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33562.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33562.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsrechten Vlieland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593461.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593461.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>VERORDENING OP DE HEFFING EN INVORDERING VAN AFVALSTOFFENHEFFING 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593790.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593790.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing Vlieland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593463.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593463.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten Wijchen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593174.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593174.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Subsidieregeling circulaire gordijnen Gemeente Zwartewaterland</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-586771.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-586771.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594009.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594009.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsheffingen Peel en Maas 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593333.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593333.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van ‘Reinigingsheffingen Lingewaard 2027’</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-587151.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-587151.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op het heffen en invorderen van afvalstoffenheffing Heemstede 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595733.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595733.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>VERORDENING OP DE HEFFING EN DE INVORDERING VAN AFVALSTOFFENHEFFING VLISSINGEN 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-585329.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-585329.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593238.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593238.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van de watersysteemheffing waterschap Brabantse Delta 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33569.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33569.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-587800.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-587800.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-587922.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-587922.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsheffingen Altena 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593842.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593842.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing gemeente Texel 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-587858.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-587858.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aanwijzingsbesluit inzamelvoorzieningen afval- en grondstoffen</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589108.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589108.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595749.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595749.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening wegenheffing Hoogheemraadschap Hollands Noorderkwartier 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33564.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33564.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing gemeente Blaricum 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-593523.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-593523.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Bergen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-585450.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-585450.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van zuiveringsheffing waterschap Brabantse Delta 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33558.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33558.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-594223.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-594223.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening zuiveringsheffing en verontreinigingsheffing Hoogheemraadschap Hollands Noorderkwartier 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33565.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33565.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing gemeente Aalten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-595368.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-595368.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Lisse 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-586882.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-586882.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ontwerpbesluit tot wijziging containerlocatie in de wijk Bloemhof (gebied Feijenoord)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590887.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590887.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van reinigingsrechten gemeente Texel 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-587727.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-587727.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening Afvalstoffenheffing Bloemendaal 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-585583.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-585583.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Teylingen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589180.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589180.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ontwerpbesluit tot vaststelling containerlocatie (Bloemhof)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590738.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590738.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Scherpenzeel 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-588959.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-588959.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten Land van Cuijk 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591168.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591168.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Midterm review Nationale Extremismestrategie</title>
+      <link>https://open.overheid.nl/details/7df054cf-8df7-4ba4-b33b-a753aa6fe721</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/7df054cf-8df7-4ba4-b33b-a753aa6fe721</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport van de Nationaal Coördinator Terrorismebestrijding en Veiligheid (NCTV). De midterm review boordeelt of aanpassingen aan de Nationale Extremismestrategiee wenselijk zijn. Bijvoorbeeld door herprioritering, accentverschuivingen in de aanpak of door, als het nodig is, nieuw beleid te ontwikkelen.</description>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591794.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591794.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit aanwijzing locaties ondergrondse containers Lunersingel 1-55</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-585679.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-585679.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beslisnota Evaluatie en doorontwikkeling Missiegedreven innovatiebeleid</title>
+      <link>https://open.overheid.nl/details/63567312-60da-42a6-b52e-e41d73c24cb0</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/63567312-60da-42a6-b52e-e41d73c24cb0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nota Genetische Bronnen 2026 - Fundament voor Weerbare Voedsel- en Ecosystemen</title>
+      <link>https://open.overheid.nl/details/a19a338d-7357-445d-8fce-ba17060533dc</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/a19a338d-7357-445d-8fce-ba17060533dc</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Deze nota schetst een nationale (korte en lange) termijn strategie voor het behoud, de toegankelijkheid en het duurzaam gebruik van genetische bronnen met inachtneming van internationale afspraken en met veel aandacht voor hun rol in innovatie.</description>
+    </item>
+    <item>
+      <title>27625, nr. 765 - Rapport Water en bodem als basis</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1286673.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1286673.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport Water en bodem als basis</description>
+    </item>
+    <item>
+      <title>AOB for the meeting of the Council (Environment) on 25 June 2026</title>
+      <link>https://open.overheid.nl/details/b6df8cf1-c403-4fb6-b581-7935059497ff</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/b6df8cf1-c403-4fb6-b581-7935059497ff</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Engelstalige publicatie aan de Europese Commissie waarin gepleit wordt voor een sterke Europese aanpak van ultra-fast fashion.</description>
+    </item>
+    <item>
+      <title>Regeling van de Staatssecretaris van Infrastructuur en Waterstaat van 14 december 2026, nr. IENW/BSK-2026/180770, tot wijziging van de Regeling bodemkwaliteit 2022 in verband met de actualisering van normdocumenten en wetstechnisch onderhoud van bijlagen C en D [KetenID WGK 028842]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-45267.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-45267.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monitoring beleidsprogramma Circulair Textiel - Peiljaar 2024</title>
+      <link>https://open.overheid.nl/details/9a0413b7-9f45-478b-afc6-8a2cf4e4cc46</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/9a0413b7-9f45-478b-afc6-8a2cf4e4cc46</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport over de resultaten uit de monitor van het beleidsprogramma circulair textiel voor het peiljaar 2024. In het beleidsprogramma is afgesproken om de voortgang van het beleidsprogramma jaarlijks te monitoren.</description>
+    </item>
+    <item>
+      <title>TK Kamerbrief Verslag COP31</title>
+      <link>https://open.overheid.nl/details/9239beb5-9a6a-451b-a68c-8244f2b96d94</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/9239beb5-9a6a-451b-a68c-8244f2b96d94</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsheffingen gemeente Weert 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592390.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592390.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Koepelnotitie Risico- en crisiscommunicatie bij uitval van elektriciteit</title>
+      <link>https://open.overheid.nl/details/99732002-3dce-43d5-b09b-a96b4423df02</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/99732002-3dce-43d5-b09b-a96b4423df02</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport met handvatten en adviezen voor communicatieprofessionals bij de voorbereiding en uitvoering op crisiscommunicatie. Deze notitie is een bijlage bij het Landelijk Crisisplan Elektriciteit (LCP-E), dat regels en richtlijnen geeft voor de beheersing van de maatschappelijke gevolgen van een (dreigende) elektriciteitscrisis,</description>
+    </item>
+    <item>
+      <title>opschalen_specialiseren_en_regionaliseren_met_circulaire_ambachtscentra</title>
+      <link>https://open.rijkswaterstaat.nl/publish/pages/235353/opschalen_specialiseren_en_regionaliseren_met_circulaire_ambachtscentra.pdf</link>
+      <guid isPermaLink="true">https://open.rijkswaterstaat.nl/publish/pages/235353/opschalen_specialiseren_en_regionaliseren_met_circulaire_ambachtscentra.pdf</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regeling van de Minister van Klimaat en Groene Groei van 14 december 2026, nr. WJZ/109340825, houdende uitvoeringsregels voor de bijmengverplichting groen gas</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-44845.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-44845.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regeling van de Minister van Klimaat en Groene Groei van 15 december 2026, nr. WJZ/108273700, tot wijziging van de Regeling nationale EZ-, LVVN- en KGG-subsidies in verband met algemene wijzigingen in titel 4.2 en de wijziging van de subsidiemodules EKOO, MOOI en HEP ten behoeve van de openstellingen in 2027 [KetenID WGK 29813]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-44462.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-44462.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van de afvalstoffenheffing Kapelle 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590704.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590704.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van 16 december 2026, houdende regels over het verhogen van het aandeel van gas uit hernieuwbare bronnen in de leveringen van gas aan afnemers (Besluit bijmengverplichting groen gas) [KetenID WGK26233]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stb-2026-482.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stb-2026-482.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592541.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592541.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591817.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591817.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van de raad van de gemeente Nissewaard, houdende regels voor de heffing en invordering van afvalstoffenheffing (Verordening afvalstoffenheffing 2027)</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-587916.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-587916.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing Smallingerland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590982.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590982.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing en reinigingsrechten 2027 Beuningen</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589978.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589978.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591752.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591752.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit tot aanwijzing van één gfe-container (groente-, fruit-en etensresten), hoek Gansstraat/Gruttostraat, gemeente Utrecht</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590266.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590266.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van de Minister van Klimaat en Groene Groei van 16 december 2026, nr. WJZ/108545269, tot wijziging van het Besluit aanwijzing toezichthouders fysieke leefomgeving in verband met het toezicht op de naleving van voorschriften over certificering en attestering ter uitvoering van de F-gassenverordening en de Verordening ozonlaagafbrekende stoffen</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-44524.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-44524.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Uitvoeringsbesluit Afvalstoffenverordening gemeente Schouwen-Duiveland 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590719.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590719.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van reinigingsrechten Smallingerland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590990.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590990.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van de afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590794.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590794.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aanbiedingsbrief bij Evaluatierapport Missiegedreven innovatiebeleid 2018–2025</title>
+      <link>https://open.overheid.nl/details/63df80ef-0c34-4399-9ef6-9a0dc9e4bd99</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/63df80ef-0c34-4399-9ef6-9a0dc9e4bd99</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Grond voor verbetering - over de rol van grond in het landelijk gebied</title>
+      <link>https://open.overheid.nl/details/61b10683-1590-45ad-b5e8-55f3f02a14b6</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/61b10683-1590-45ad-b5e8-55f3f02a14b6</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Onderzoek over de grondmarkt in het landelijk gebied en 3 aanbevelingen over welke maatregelen nodig zijn om de werking van de grondmarkt te verbeteren opdat maatschappelijke opgaven in het gebied beter kunnen worden gerealiseerd.</description>
+    </item>
+    <item>
+      <title>Ontwerp-Stroomgebiedbeheerplannen 2028-2033</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-45702.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-45702.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592455.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592455.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van reinigingsheffingen gemeente Horst aan de Maas 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591463.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591463.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590930.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590930.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing en reinigingsrechten gemeente Heumen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592406.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592406.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage Second Biennial Transparency Report and Ninth National Communication of the Netherlands 2026</title>
+      <link>https://open.overheid.nl/details/51dac0d8-064c-47aa-b055-af9050cd4e23</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/51dac0d8-064c-47aa-b055-af9050cd4e23</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van provinciale staten van Zeeland houdende de Verordening op de heffing en de invordering van leges provincie Zeeland 2024</title>
+      <link>https://zoek.officielebekendmakingen.nl/prb-2026-21771.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/prb-2026-21771.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van Gedeputeerde Staten van de Provincie Zeeland van 15 december 2026, tot vaststelling van de Beleidsregels tijdelijke afwijking laad- en lostijden en/of extra opslag wegens afsluiting van de Westerscheldetunnel Provincie Zeeland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/prb-2026-21746.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/prb-2026-21746.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590557.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590557.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591867.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591867.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Hellendoorn 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590779.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590779.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing gemeente Voerendaal 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590475.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590475.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590435.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590435.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590000.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590000.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>De stand van zaken van CCS-project Aramis en de rol van afvalenergiecentrales als launching customer.</title>
+      <link>https://zoek.officielebekendmakingen.nl/kv-tk-2026Z28148.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/kv-tk-2026Z28148.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kamerbrief Reactie op jaarverslag 2025 Nationale ombudsman</title>
+      <link>https://open.overheid.nl/details/e68d653a-6789-4306-861e-cbed59ca44b0</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/e68d653a-6789-4306-861e-cbed59ca44b0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>De Eerste Kamer heeft een afschrift van deze brief gekregen.</description>
+    </item>
+    <item>
+      <title>37020-IV, nr. 36 - Uitvoeringsagenda en Uitvoeringsrapportage Aruba no2 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1286646.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1286646.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Uitvoeringsagenda en Uitvoeringsrapportage Aruba no2 2026</description>
+    </item>
+    <item>
+      <title>24170, nr. 448 - Monitor Nationale Strategie voortgang VN-Verdrag Handicap</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1286640.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1286640.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Monitor Nationale Strategie voortgang VN-Verdrag Handicap</description>
+    </item>
+    <item>
+      <title>Verordening van de gemeenteraad van Venray houdende regels voor de heffing en invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-591376.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-591376.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ontwerp-Nationaal Waterprogramma 2028-2033</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-45681.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-45681.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jaarverslag 2025 van de Nationale ombudsman, de Kinderombudsman en de Veteranenombudsman</title>
+      <link>https://open.overheid.nl/details/6be90c4b-9a28-4047-a0ba-b67694f1ecf6</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/6be90c4b-9a28-4047-a0ba-b67694f1ecf6</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsheffingen 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-590439.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-590439.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Landelijk Crisisplan Elektriciteit (LCP-E)</title>
+      <link>https://open.overheid.nl/details/bea2f03d-ccba-4bc8-a8c7-a66850263ead</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/bea2f03d-ccba-4bc8-a8c7-a66850263ead</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Overzicht op hoofdlijnen van de gemaakte afspraken over de beheersing van een (dreigende) elektriciteitscrisis. Dit rapport bevat een beschrijving van de rolverdeling tussen het Rijk en de veiligheidsregio’s en inzicht in de mogelijke cascade-effecten van een eventuele elektriciteitsuitval op andere kritieke sectoren.</description>
+    </item>
+    <item>
+      <title>Kamerbrief over voortgangsrapportage circulair textiel</title>
+      <link>https://open.overheid.nl/details/457c31c6-98ad-4887-80ed-a6ca4fd0096d</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/457c31c6-98ad-4887-80ed-a6ca4fd0096d</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Minister Van Veldhoven-van der Meer (Klimaat en Groene Groei) informeert de Tweede Kamer over de voortgang van het Beleidsprogramma Circulair Textiel 2025-2030, om minder grondstoffen te gebruiken, textielafval te verminderen en producten langer te kunnen gebruiken.</description>
+    </item>
+    <item>
+      <title>Voortgangsbrief oprichting Nationaal Agentschap voor Disruptieve Innovatie</title>
+      <link>https://open.overheid.nl/details/cb46e5f8-fc6e-48ac-aa53-938005f6bc81</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/cb46e5f8-fc6e-48ac-aa53-938005f6bc81</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Visie op de regio en regionale samenwerking in het openbaar bestuur</title>
+      <link>https://open.overheid.nl/details/0f45b537-9969-4a3f-ac2f-bd59479d08ca</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/0f45b537-9969-4a3f-ac2f-bd59479d08ca</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport over de visie van het kabinet om de huidige praktijk van regionale samenwerking te verbeteren en een fundamenteel gesprek over de toekomstige inrichting van het openbaar bestuur te voeren. Aspecten als versterking van slagkracht, democratische legitimiteit en bestuurlijke samenhang staan hierbij centraal.</description>
+    </item>
+    <item>
+      <title>Kamerbrief met vooruitblik beheer staatsdeelnemingen 2027</title>
+      <link>https://open.overheid.nl/details/3f492c5a-bd41-4913-a975-be2cbb3e7451</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/3f492c5a-bd41-4913-a975-be2cbb3e7451</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Minister Heinen (Financiën) informeert de Tweede Kamer met een vooruitblik op het beheer van staatsdeelnemingen in 2027. De Eerste Kamer heeft eenzelfde brief ontvangen.</description>
+    </item>
+    <item>
+      <title>Biogebaseerd Textiel - Kansen en belemmeringen voor biogebaseerde kleding</title>
+      <link>https://open.overheid.nl/details/18e2fb17-272b-4eff-baf7-70d2bce1ca8c</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/18e2fb17-272b-4eff-baf7-70d2bce1ca8c</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport over kansen en belemmeringen voor de ontwikkeling van een rendabel businessmodel voor biogebaseerde kleding. De analyse in dit onderzoek richt zich op de duurzaamheidsaspecten van hennep, viscose/lyocell en polymelkzuur of PLA.</description>
+    </item>
+    <item>
+      <title>Beslisnota bij Kamerbrief over voortgangsrapportage circulair textiel</title>
+      <link>https://open.overheid.nl/details/288d2dc2-3da7-409c-a31f-1f7d33d29525</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/288d2dc2-3da7-409c-a31f-1f7d33d29525</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In een beslisnota staat achtergrondinformatie die bewindspersonen gebruiken bij de besluitvorming over een Kamerstuk.</description>
+    </item>
+    <item>
+      <title>Uitvoeringsagenda Stimulering Aardwarmte</title>
+      <link>https://open.overheid.nl/details/78cd7355-6b47-4598-9060-b1870ccefded</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/78cd7355-6b47-4598-9060-b1870ccefded</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Evaluatie Uitvoeringswet verordening terroristische online inhoud - Eindrapport</title>
+      <link>https://open.overheid.nl/details/93ed4650-2514-4222-8951-2757a4b5d9fb</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/93ed4650-2514-4222-8951-2757a4b5d9fb</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport van het Wetenschappelijk Onderzoek en Datacentrum (WODC). Het rapport bevat de evalueert de Uitvoeringswet verordening terroristische online inhoud (Uitvoeringswet TOI). Het gaat om de periode vanaf de inwerkingtreding van de Uitvoeringswet TOI op 1 september 2023 tot en met juni 2026.</description>
+    </item>
+    <item>
+      <title>Landelijk risicoprofiel brandweerzorg door JenV</title>
+      <link>https://open.overheid.nl/details/19673143-3dd7-43f3-b18d-e02631b431e1</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/19673143-3dd7-43f3-b18d-e02631b431e1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Het rapport bespreekt in hoeverre de huidige beschikbare (specialistische) brandweercapaciteiten is voorbereid op grootschalig en specialistisch optreden.</description>
+    </item>
+    <item>
+      <title>Unieke scenarios met vergelijkbare patronen</title>
+      <link>https://open.overheid.nl/details/4b588d15-ce45-41ca-b529-599995b850f9</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/4b588d15-ce45-41ca-b529-599995b850f9</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport van het Nederlands Instituut Publieke Veiligheid (NIPV). Het rapport onderzoekt de gezamenlijke slagkracht van de brandweer bij 4 scenario's: rivieroverstromingen, gelijktijdige natuurbranden, grootschalige chemische incidenten en instortingen.</description>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing gemeente Heerde 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592050.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592050.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing gemeente Gennep 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-592732.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-592732.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SEO-eindrapport vergelijking van primaire arbeidsvoorwaarden tussen de zorg en andere sectoren</title>
+      <link>https://open.overheid.nl/details/9e9184d3-0e23-47a8-bbfb-03484c399f12</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/9e9184d3-0e23-47a8-bbfb-03484c399f12</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Evaluatie Missiegedreven Innovatiebeleid 2018-2025</title>
+      <link>https://open.overheid.nl/details/c4d70a56-47dd-4a5c-93e2-e77314249a21</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/c4d70a56-47dd-4a5c-93e2-e77314249a21</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Algemeen ambtsbericht Irak (december 2026)</title>
+      <link>https://open.overheid.nl/details/1d865230-fb10-433c-8dee-4df1934daa9e</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/1d865230-fb10-433c-8dee-4df1934daa9e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Dit Algemeen ambtsbericht beschrijft de situatie in Irak voor zover deze van belang is voor de beoordeling van asielaanvragen van personen die afkomstig zijn uit Irak voor de besluitvorming over terugkeer van afgewezen Iraakse asielzoekers. Dit ambtsbericht is een actualisering van het ambtsbericht over Irak van november 2023. De verslagperiode is van november 2023 tot en met november 2026.</description>
+    </item>
+    <item>
+      <title>Terms of Reference bij Algemeen ambtsbericht Irak (december 2026)</title>
+      <link>https://open.overheid.nl/details/7668f128-816a-448f-b2de-2d31d5aff303</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/7668f128-816a-448f-b2de-2d31d5aff303</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Aandachtspunten voor het Algemeen ambtsbericht Irak (december 2026).</description>
+    </item>
+    <item>
+      <title>Tweede stand-van-zakenbrief douane 2026</title>
+      <link>https://open.overheid.nl/details/981d0a66-8468-4f91-a0b8-f89816580f16</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/981d0a66-8468-4f91-a0b8-f89816580f16</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Staatssecretaris Eerenberg (Financiën) informeert de Tweede Kamer over de stand van zaken van actuele onderwerpen binnen de Douane. Eenzelfde brief is aan de Eerste Kamer gestuurd.</description>
+    </item>
+    <item>
+      <title>Documenten deel 2 bij besluit op Woo-verzoek over rapport Public Buyers Group Duurzame Zonnepanelen</title>
+      <link>https://open.overheid.nl/details/eb2e53da-a9b8-4ade-bd6f-38683de7b146</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/eb2e53da-a9b8-4ade-bd6f-38683de7b146</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Openbaar gemaakte documenten deel 2bij een besluit op een verzoek om informatie over het rapport van de Public Buyers Group voor Duurzame Zonnepanelen vanaf december 2024.</description>
+    </item>
+    <item>
+      <title>Periodieke rapportage Financiële Markten</title>
+      <link>https://open.overheid.nl/details/e2247aeb-b126-4d33-847e-1adf29e4456f</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/e2247aeb-b126-4d33-847e-1adf29e4456f</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>De periodieke rapportage over artikel 2 Financiële Markten van Begrotingshoofdstuk IX Financiën en Nationale Schuld. Deze rapportage brengt over de periode van 2017 tot en met 2023 in beeld in hoeverre de middelen en instrumenten hebben bijgedragen aan het bereiken van de algemene doelstelling, namelijk beleid en regelgeving maken voor een stabiele en integere werking van financiële markten, met betrouwbare dienstverlening van financiële instellingen aan burgers en bedrijven.</description>
+    </item>
+    <item>
+      <title>Besluit op Woo-verzoek over uien</title>
+      <link>https://open.overheid.nl/details/ab830ff1-e31e-429c-ae04-a5563ec07811</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/ab830ff1-e31e-429c-ae04-a5563ec07811</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Besluit op een verzoek om informatie over uien die door telers aan een bepaalde uienhandelaar zijn geleverd, verwerkt en/of voor verkoop of export zijn geregistreerd. Het verzoek is gedaan op basis van de Wet open overheid (Woo).</description>
+    </item>
+    <item>
+      <title>Onderzoek inrichting governance realisatie GWV</title>
+      <link>https://open.overheid.nl/details/44c170f7-515a-4ca1-8bd4-aa9584ed21a9</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/44c170f7-515a-4ca1-8bd4-aa9584ed21a9</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rapport over de doorontwikkeling en het beheer van de Generieke Woo-voorziening (GWV). Het gaat om de kwaliteit van de governance, processen, sturing, cultuur en samenwerking tussen opdrachtgever en opdrachtnemer, en in de mate waarin de opgave doeltreffend en doelmatig gerealiseerd kan worden.</description>
+    </item>
+    <item>
+      <title>Bijlage 8 Bekostiging groene klimaatadaptatie</title>
+      <link>https://open.overheid.nl/details/b4d35b7c-2b9b-4c63-bca2-e8bc9a376d82</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/b4d35b7c-2b9b-4c63-bca2-e8bc9a376d82</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Voorlopige beoordeling RRF betaalverzoek Spanje</title>
+      <link>https://open.overheid.nl/details/357c641f-b49b-4dbe-b7d3-7da4a1eff485</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/357c641f-b49b-4dbe-b7d3-7da4a1eff485</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>bm_26-39_ospar_beach_litter_monitoring_in_the_netherlands_update_2025_part_ii_applied_methods</title>
+      <link>https://open.rijkswaterstaat.nl/publish/pages/235177/bm_26-39_ospar_beach_litter_monitoring_in_the_netherlands_update_2025_part_ii_applied_methods.pdf</link>
+      <guid isPermaLink="true">https://open.rijkswaterstaat.nl/publish/pages/235177/bm_26-39_ospar_beach_litter_monitoring_in_the_netherlands_update_2025_part_ii_applied_methods.pdf</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>0072_3650-5-2020_nl-gietijzer-pdf</title>
+      <link>https://open.rijkswaterstaat.nl/publish/pages/235262/0072_3650-5-2020_nl-gietijzer-pdf.pdf</link>
+      <guid isPermaLink="true">https://open.rijkswaterstaat.nl/publish/pages/235262/0072_3650-5-2020_nl-gietijzer-pdf.pdf</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Voorlopige beoordeling RRF betaalverzoek Roemenië</title>
+      <link>https://open.overheid.nl/details/eb5c6853-32be-427d-b840-4728eda91f17</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/eb5c6853-32be-427d-b840-4728eda91f17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Voorlopige beoordeling RRF betaalverzoek Italië</title>
+      <link>https://open.overheid.nl/details/2704af08-7587-44e9-9c6c-b53e2e97febb</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/2704af08-7587-44e9-9c6c-b53e2e97febb</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Documenten bij besluit op Woo-verzoek over Ondersteuningsteam Buitenland en Radar Advies Groep</title>
+      <link>https://open.overheid.nl/details/da9ae0bc-72d5-49f7-b730-0347d8df8e55</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/da9ae0bc-72d5-49f7-b730-0347d8df8e55</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Openbaar gemaakte documenten na een verzoek om informatie over het Ondersteuningsteam Buitenland (OTB) en de Radar Advies Groep. De verzoeker vraagt onder meer om aanbestedingsdocumenten, werkinstructies en klachten. Het gaat om een verzoek op basis van de Wet open overheid (Woo). Let op: dit bestand is 242 MB groot.</description>
+    </item>
+    <item>
+      <title>Naslagwerk voor gemeentelijke opvang Oekraïense ontheemden - versie 8.3</title>
+      <link>https://open.overheid.nl/details/eef606c1-5673-4e2a-856c-c1b7d1e119d8</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/eef606c1-5673-4e2a-856c-c1b7d1e119d8</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Dit naslagwerk voor de gemeentelijke opvang van Oekraïense ontheemden (naslagwerk GOO) vervangt de Handreiking Gemeentelijke Opvang Oekraïners. Het doel van dit naslagwerk is om gemeenten een instrument te geven om snel actuele informatie over de opvang van Oekraïense ontheemden te vinden. Dit is versie 8.3 van de handreiking.</description>
+    </item>
+    <item>
+      <title>Kamerbrief Afvalpreventieprogramma 2026-2032</title>
+      <link>https://open.overheid.nl/details/489559c3-acae-4d7a-8330-966889f206d2</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/489559c3-acae-4d7a-8330-966889f206d2</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PALLAS-nieuwbouwprogramma -Vierde Voortgangsrapportage - Eerste half jaar 2026</title>
+      <link>https://open.overheid.nl/details/12df027f-e5fd-4068-9a12-f80b7cf83ebb</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/12df027f-e5fd-4068-9a12-f80b7cf83ebb</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bijlage 5 Algemene Borging &amp; Sturing op Private Gronden</title>
+      <link>https://open.overheid.nl/details/a4683b65-f075-421e-b81d-74602057db5b</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/a4683b65-f075-421e-b81d-74602057db5b</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van 15 december 2026 tot wijziging van enkele besluiten ter uitvoering van Verordening (EU) 2024/1157 van het Europees Parlement en de Raad van 11 april 2024 betreffende de overbrenging van afvalstoffen en ter aanvullende implementatie van Richtlijn (EU) 2018/851 van het Europees Parlement en de Raad van 30 mei 2018 tot wijziging van Richtlijn 2008/98/EG betreffende afvalstoffen (Besluit uitvoering EU-verordening overbrenging van afvalstoffen en aanvullende implementatie Kaderrichtlijn afvalstoffen) [KetenID WGK 028802]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stb-2026-476.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stb-2026-476.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>36708, nr. 113 - Inkomen in Beeld Verkenning verbeterde inkomensregistratie voor zelfstandigen</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1286464.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1286464.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Inkomen in Beeld Verkenning verbeterde inkomensregistratie voor zelfstandigen</description>
+    </item>
+    <item>
+      <title>Beslisnota bij Kamerbrief Afvalpreventieprogramma 2026 2032</title>
+      <link>https://open.overheid.nl/details/dfa63a90-036c-4352-a359-a94eacbb93b0</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/dfa63a90-036c-4352-a359-a94eacbb93b0</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening afvalstoffenheffing gemeente Asten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-584192.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-584192.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening watersysteemheffing Waterschap Vallei en Veluwe 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33212.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33212.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-588957.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-588957.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ontwerp-Projectbesluit KRW IJssel, maatregelen Fraterwaard</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-45465.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-45465.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-588876.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-588876.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van de afvalstoffenheffing Drechterland 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-588996.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-588996.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening reinigingsheffingen gemeente Overbetuwe 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-586805.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-586805.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Besluit van het dagelijks bestuur van stadsdeel Zuid tot het aanwijzen van plekken voor containers en grof afval ter hoogte van Christiaan Neefestraat 52-486</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-583859.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-583859.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Regeling van de Minister van Infrastructuur en Waterstaat van 10 december 2026, nr. IENW/BSK-2026/230993, tot wijziging van de Regeling tarieven transportsectoren, de Omgevingsregeling en de Regeling examinatoren voor luchtvarenden 2004 in verband met het indexeren van tarieven en enige andere wijzigingen [KetenID WGK029483]</title>
+      <link>https://zoek.officielebekendmakingen.nl/stcrt-2026-43783.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/stcrt-2026-43783.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aanwijzingsbesluit: plaatsing ondergrondse containers voor afvalinzameling van huishoudelijk restafval en papier</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-583428.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-583428.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing en reinigingsrechten Utrechtse Heuvelrug 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589619.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589619.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-588841.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-588841.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening verontreinigingsheffing Waterschap Vallei en Veluwe 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33213.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33213.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening verontreinigingsheffing Hoogheemraadschap De Stichtse Rijnlanden 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33366.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33366.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589544.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589544.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten gemeente Beesel 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-589330.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-589330.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tijdelijke nadere regels Afvalinzameling voor inwoners met mobiliteitsbeperking(en) 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-584117.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-584117.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening op de heffing en invordering van afvalstoffenheffing Simpelveld 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/gmb-2026-584134.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/gmb-2026-584134.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verordening zuiveringsheffing Waterschap Vallei en Veluwe 2027</title>
+      <link>https://zoek.officielebekendmakingen.nl/wsb-2026-33214.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/wsb-2026-33214.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Antwoord op vragen van het lid Zalinyan over ‘gerommel en gesjoemel’ met inleverpunten voor statiegeld</title>
+      <link>https://zoek.officielebekendmakingen.nl/blg-1286496.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/blg-1286496.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inkoopbeleid GISD Regio Alkmaar 2026</title>
+      <link>https://zoek.officielebekendmakingen.nl/bgr-2026-3126.html</link>
+      <guid isPermaLink="true">https://zoek.officielebekendmakingen.nl/bgr-2026-3126.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beslisnota bij antwoorden op Kamervragen over ‘gerommel en gesjoemel’ met inleverpunten voor statiegeld</title>
+      <link>https://open.overheid.nl/details/1c517bd8-e807-4bc7-b7a7-142d3e38a750</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/1c517bd8-e807-4bc7-b7a7-142d3e38a750</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In een beslisnota staat achtergrondinformatie die bewindspersonen gebruiken bij de besluitvorming over een Kamerstuk.</description>
+    </item>
+    <item>
+      <title>Gezondheidseffecten van houtrook</title>
+      <link>https://open.overheid.nl/details/2ed5aa45-a057-4994-86ce-ffc1e3c4a362</link>
+      <guid isPermaLink="true">https://open.overheid.nl/details/2ed5aa45-a057-4994-86ce-ffc1e3c4a362</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Dit rapport geeft een overzicht van de wetenschappelijke kennis over houtrook en de mogelijke gezondheidseffecten. Ook wordt ingegaan op de situatie in Nederland en de mate waarin de onderzoeksresultaten van toepassing zijn op de Nederlandse context.</description>
     </item>
   </channel>
 </rss>
