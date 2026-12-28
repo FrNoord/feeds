@@ -4,7 +4,14 @@
     <title>data.gov.uk - waste</title>
     <link>https://ckan.publishing.service.gov.uk/api/action/package_search?q=waste&amp;rows=30&amp;sort=metadata_modified+desc</link>
     <description>Feed gemaakt door feedtest voor data.gov.uk - waste</description>
-    <lastBuildDate>Sun, 20 Dec 2026 09:44:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:49:23 GMT</lastBuildDate>
+    <item>
+      <title>GeoChemFoam files for tracer transport simulation on a low-resolution CT image of reaggregated Oxford Clay</title>
+      <link>https://www.data.gov.uk/dataset/3f3eeccc-7302-4c49-9ba6-8bc6ed4b3189/geochemfoam-files-for-tracer-transport-simulation-on-a-low-resolution-ct-image-of-reaggregated-</link>
+      <guid isPermaLink="true">https://www.data.gov.uk/dataset/3f3eeccc-7302-4c49-9ba6-8bc6ed4b3189/geochemfoam-files-for-tracer-transport-simulation-on-a-low-resolution-ct-image-of-reaggregated-</guid>
+      <pubDate>Fri, 25 Dec 2026 21:31:19 GMT</pubDate>
+      <description>The simulation models tracer being injected at the inlet of a reaggregated pressed column of Oxford Clay, based on a pressure drop across the length of the column. The Oxford Clay sample used was a "Rockfall sample" collected from the Must Farm quarry in October 2023, UK Grid reference location is Easting 523647 and Northing 296788. Foil wrapping was used as a preservation method. The upload contains: &gt; A zip file containing bash script files and the CT image in ".raw" format on which the sim...</description>
+    </item>
     <item>
       <title>Concentrations of per- and polyfluoroalkyl substances (PFASs) in sediments of the Forth estuary, 2020-2021, and north Aberdeenshire coastline, 2023, Scotland</title>
       <link>https://www.data.gov.uk/dataset/e567e0e6-0df2-45d0-a389-6dbee4c30f6c/concentrations-of-per-and-polyfluoroalkyl-substances-pfass-in-sediments-of-the-forth-estuary-20</link>
@@ -346,13 +353,6 @@
       <guid isPermaLink="true">https://www.data.gov.uk/dataset/2e4af7f9-7465-4d6f-9277-2fe95a9d98ec/altnabreac-site-investigation</guid>
       <pubDate>Fri, 13 Nov 2026 17:44:42 GMT</pubDate>
       <description>Surface and borehole information for a nuclear waste site investigation programme at Altnabreac, Northern Scotland. Dataset includes geological mapping, surface geophysics, borehole information, borehole geophysics and spring survey geochemistry.</description>
-    </item>
-    <item>
-      <title>Geophysical logs database</title>
-      <link>https://www.data.gov.uk/dataset/87735558-67b3-4730-b241-d25fc8749501/geophysical-logs-database1</link>
-      <guid isPermaLink="true">https://www.data.gov.uk/dataset/87735558-67b3-4730-b241-d25fc8749501/geophysical-logs-database1</guid>
-      <pubDate>Fri, 13 Nov 2026 17:44:23 GMT</pubDate>
-      <description>The British Geological Survey Geophysical Logs Database provides an index into downhole geophysical log data from onshore UK boreholes held by BGS within the National Geoscience Data Centre (NGDC). Geophysical log data may be used to understand stratigraphy, aid mapping work, assess resources like groundwater and quantify subsurface variability, so they are critical to many projects across the geoscience sector in the UK, including those which contribute towards net zero objectives such as th...</description>
     </item>
   </channel>
 </rss>
